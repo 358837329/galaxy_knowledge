@@ -1,0 +1,16 @@
+{
+  "pid": "WaterHeatTimeLeft",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint16",
+  "range": {
+    "min": 0,
+    "max": 1440
+  },
+  "step": 1,
+  "unit": "min",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.waterHeatTimeLeft",
+  "comment": "热水器剩余加热时间（只读）：热水器（集成空调 ep4 热水子系统），HVAC 功能码 0x1809，0~1440min。"
+}

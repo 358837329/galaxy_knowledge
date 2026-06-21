@@ -1,0 +1,9 @@
+{
+  "pid": "LowBattery",
+  "type": "event",
+  "dataType": "bool",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.lowBattery",
+  "comment": "低电量告警。"
+}

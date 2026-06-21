@@ -1,0 +1,10 @@
+{
+  "pid": "Power",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.power",
+  "comment": "开关：布尔型，控制灯具/继电器电源通断。"
+}

@@ -1,0 +1,17 @@
+{
+  "pid": "LightScene",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "reading",
+    "relax",
+    "movie",
+    "party",
+    "night"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.lightScene",
+  "comment": "灯光场景：预设阅读/休闲/观影/派对/夜灯模式。"
+}

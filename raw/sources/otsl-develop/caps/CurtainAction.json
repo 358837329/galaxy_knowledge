@@ -1,0 +1,14 @@
+{
+  "pid": "CurtainAction",
+  "type": "command",
+  "dataType": "enum",
+  "values": [
+    "open",
+    "close",
+    "stop"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.curtainAction",
+  "comment": "窗帘动作。"
+}

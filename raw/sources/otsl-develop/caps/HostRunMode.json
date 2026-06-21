@@ -1,0 +1,14 @@
+{
+  "pid": "HostRunMode",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint8",
+  "range": {
+    "min": 0,
+    "max": 14
+  },
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.hostRunMode",
+  "comment": "主机运行模式上报（只读）：HVAC 功能码 0x043B，0~14 共 15 种状态（0制冷…14关机）。"
+}

@@ -1,0 +1,9 @@
+{
+  "pid": "FilterReset",
+  "type": "command",
+  "dataType": "bool",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.filterReset",
+  "comment": "新风滤网清洗重置：HVAC 功能码 0x0C25，写 1 触发（重置后运行时长清零）。"
+}

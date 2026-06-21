@@ -1,0 +1,15 @@
+{
+  "pid": "ColorTemp",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint16",
+  "range": {
+    "min": 2700,
+    "max": 6500
+  },
+  "unit": "K",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.colorTemp",
+  "comment": "色温：单位开尔文(K)，2700~6500K（暖白到冷白）。"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Keys 自描述",
+  "mappingId": "MAP.Keys.ZB.Std",
+  "pid": "Keys",
+  "type": "composite",
+  "dataType": "array",
+  "protocol": "zigbee",
+  "default": true
+}

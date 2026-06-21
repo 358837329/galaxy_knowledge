@@ -1,0 +1,18 @@
+{
+  "description": "ZCL Window Covering 开/关/停：cluster 0x0102，open→cmd 0x00(UpOpen)，close→0x01(DownClose)，stop→0x02(Stop)。",
+  "mappingId": "MAP.CurtainAction.ZB.Std",
+  "pid": "CurtainAction",
+  "type": "command",
+  "dataType": "enum",
+  "protocol": "zigbee",
+  "default": true,
+  "cluster": "0x0102",
+  "downlink": {
+    "cmdMap": {
+      "open": "0x00",
+      "close": "0x01",
+      "stop": "0x02"
+    },
+    "payload": []
+  }
+}

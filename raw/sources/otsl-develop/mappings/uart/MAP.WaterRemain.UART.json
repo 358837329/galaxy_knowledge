@@ -1,0 +1,21 @@
+{
+  "description": "热水量/热水续航百分比（只读）：功能码 0x180A，上行 raw 直传，范围0~100%。",
+  "mappingId": "MAP.WaterRemain.UART",
+  "pid": "WaterRemain",
+  "type": "property",
+  "dataType": "uint8",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x180A",
+  "length": 2,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

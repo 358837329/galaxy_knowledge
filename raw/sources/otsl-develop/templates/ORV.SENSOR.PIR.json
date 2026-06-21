@@ -1,0 +1,21 @@
+{
+  "description": "PIR 运动传感器品类模板",
+  "templateId": "ORV.SENSOR.PIR",
+  "category": "Sensor",
+  "nameI18n": "device.sensor.pir",
+  "icon": "sensorPir",
+  "power": "battery",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Sensor",
+      "subDeviceType": "MotionSensor",
+      "caps": [
+        "Motion",
+        "Illuminance",
+        "BatteryLevel",
+        "LowBattery"
+      ]
+    }
+  ]
+}

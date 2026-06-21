@@ -1,0 +1,26 @@
+{
+  "description": "底壳继电器开关：继电器服务 serverId=112，下行用 EXEC_COMMAND(0x17) 的设置继电器状态命令 eid=5，内容 [继电器编号 relayNo, 状态值]（开=1/关=0）；上行读继电器状态属性 0x0002，按 relayNo 取本路状态字节，raw!=0 为开。relayNo 取本端点的继电器编号（1~4，deviceCreate 时解析）。",
+  "mappingId": "MAP.Power.UART.Relay",
+  "pid": "Power",
+  "type": "property",
+  "dataType": "bool",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x00000070",
+  "length": 1,
+  "access": "rw",
+  "downlink": {
+    "cmdType": "0x17",
+    "cmdId": "0x0005",
+    "encodeExpr": "[relayNo, value ? 1 : 0]"
+  },
+  "uplink": {
+    "cmdType": "0x95",
+    "attrId": "0x0002",
+    "decodeExpr": "raw != 0"
+  },
+  "readProperty": {
+    "cmdType": "0x15",
+    "attrId": "0x0002"
+  }
+}

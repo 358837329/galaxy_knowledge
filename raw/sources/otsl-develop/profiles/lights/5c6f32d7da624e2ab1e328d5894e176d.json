@@ -1,0 +1,10 @@
+{
+  "description": "欧瑞博『防眩智能筒灯 柔光系列』调光灯：ZigBee，仅支持开关与亮度调节，无色温能力。默认开/亮度 70%，缓亮/缓灭 2s。",
+  "profileId": "ORV.LIGHT.DIM.M5C6F32D7DA624E2AB1E328D5894E176D",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.LIGHT.DIM",
+  "modelId": "5c6f32d7da624e2ab1e328d5894e176d",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.light.antiglareSoftDownlight"
+}

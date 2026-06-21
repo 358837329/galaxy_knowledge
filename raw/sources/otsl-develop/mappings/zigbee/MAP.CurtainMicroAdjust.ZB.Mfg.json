@@ -1,0 +1,14 @@
+{
+  "description": "窗帘微调：ZigBee 厂商自定义命令（微调上/下，斑马帘）；cmd 待厂商规范确认。",
+  "mappingId": "MAP.CurtainMicroAdjust.ZB.Mfg",
+  "pid": "CurtainMicroAdjust",
+  "type": "command",
+  "dataType": "enum",
+  "protocol": "zigbee",
+  "default": true,
+  "mfgSpecific": true,
+  "cluster": "0x0102",
+  "downlink": {
+    "note": "厂商自定义微调命令"
+  }
+}

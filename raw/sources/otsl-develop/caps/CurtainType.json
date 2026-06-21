@@ -1,0 +1,18 @@
+{
+  "pid": "CurtainType",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.curtainType",
+  "comment": "窗帘帘类：rollerShade卷帘/venetianBlind百叶帘/zebraBlind斑马帘/shangrila香格里拉帘/dreamCurtain梦幻帘/sliding开合帘。部分管状电机可在四种间设置，设置后功能不同。",
+  "values": [
+    "rollerShade",
+    "venetianBlind",
+    "zebraBlind",
+    "shangrila",
+    "dreamCurtain",
+    "sliding"
+  ]
+}

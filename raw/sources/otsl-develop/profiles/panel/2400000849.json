@@ -1,0 +1,10 @@
+{
+  "description": "欧瑞博『银河中控屏 MixPad S7』Profile：WiFi 云原生接入；设置类能力 音乐 + 智能语音（《MixPad型号》控制类功能=无）。",
+  "profileId": "ORV.PANEL.MIXPAD.M2400000849",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.PANEL.MIXPAD",
+  "modelId": "2400000849",
+  "manufacturer": "ORVIBO",
+  "protocol": "wifi",
+  "nameI18n": "device.panel.mixpadS7"
+}

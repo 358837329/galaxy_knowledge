@@ -1,0 +1,24 @@
+{
+  "description": "欧瑞博『3D光影智能窗帘二代』：ZigBee 梦幻帘，开/关/停 + 0~100% 行程 + 叶片角度0~170° + 电机转向 + 查找设备。",
+  "profileId": "ORV.CURTAIN.SHEER.MBAF22111A0824E07A07514CB009D19F9",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.CURTAIN.SHEER",
+  "modelId": "baf22111a0824e07a07514cb009d19f9",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.curtain.shadow3dV2",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "CurtainAngle",
+          "range": {
+            "min": 0,
+            "max": 170
+          }
+        }
+      ]
+    }
+  ]
+}

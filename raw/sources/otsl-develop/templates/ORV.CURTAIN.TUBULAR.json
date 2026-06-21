@@ -1,0 +1,23 @@
+{
+  "description": "管状电机品类模板（ZigBee Window Covering）：可设卷帘/百叶帘/斑马帘/香格里拉帘四种帘类，叶片角度随帘类、限位设置、微调、电机转向。",
+  "templateId": "ORV.CURTAIN.TUBULAR",
+  "category": "Curtain",
+  "nameI18n": "device.curtain.tubular",
+  "icon": "curtainTubular",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Curtain",
+      "subDeviceType": "TubularMotor",
+      "caps": [
+        "CurtainAction",
+        "CurtainPosition",
+        "CurtainAngle",
+        "CurtainReverse",
+        "CurtainType",
+        "CurtainLimitSet",
+        "CurtainMicroAdjust"
+      ]
+    }
+  ]
+}

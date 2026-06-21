@@ -1,0 +1,11 @@
+{
+  "pid": "Online",
+  "type": "property",
+  "access": "r",
+  "dataType": "bool",
+  "system": true,
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.online",
+  "comment": "设备在线状态，只读。"
+}

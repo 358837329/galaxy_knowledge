@@ -1,0 +1,16 @@
+{
+  "pid": "WaterMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "eco",
+    "highPerf",
+    "longLasting"
+  ],
+  "default": "highPerf",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.waterMode",
+  "comment": "热水器工作模式：热水器（集成空调 ep4 热水子系统），HVAC 功能码 0x180C，eco=1节能/highPerf=2高性能(默认)/longLasting=3长续航。S350L 仅 [eco,highPerf]，V180 Pro 全三档。"
+}

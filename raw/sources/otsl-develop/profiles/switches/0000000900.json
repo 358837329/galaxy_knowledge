@@ -1,0 +1,30 @@
+{
+  "description": "欧瑞博『银河智能开关 S1（二键）』：ZigBee，EP1 面板（2 按键）+ EP2~EP3 继电器 2 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.S1.2K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.2K",
+  "modelId": "0000000900",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.s1.2key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "pid": "KeyPress",
+  "type": "event",
+  "dataType": "struct",
+  "fields": {
+    "keyIndex": "uint8",
+    "event": "enum:single|double|long|longRelease"
+  },
+  "sceneSupported": true,
+  "scheduleSupported": false,
+  "descI18n": "cap.keyPress",
+  "comment": "按键事件：运行时上报具体按键动作。可被情景模式引用。与 Keys 配置配合使用。"
+}

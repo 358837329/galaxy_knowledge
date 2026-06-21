@@ -1,0 +1,16 @@
+{
+  "pid": "CurtainAngle",
+  "type": "property",
+  "access": "rw",
+  "dataType": "int8",
+  "range": {
+    "min": 0,
+    "max": 180
+  },
+  "unit": "°",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.curtainAngle",
+  "comment": "叶片角度：0~180°，步距30°；实际范围随帘类/型号（百叶帘0~180、香格里拉0~90、梦幻帘0~170），见 Profile.rangeByType。",
+  "step": 30
+}

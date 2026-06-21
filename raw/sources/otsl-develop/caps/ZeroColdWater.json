@@ -1,0 +1,10 @@
+{
+  "pid": "ZeroColdWater",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.zeroColdWater",
+  "comment": "零冷水运行开关：HVAC 功能码 0x1804，0关/1开(默认)。"
+}

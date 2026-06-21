@@ -1,0 +1,15 @@
+{
+  "pid": "WaterRemain",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint8",
+  "range": {
+    "min": 0,
+    "max": 100
+  },
+  "unit": "%",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.waterRemain",
+  "comment": "热水量（热水续航百分比，只读）：热水器（集成空调 ep4 热水子系统），HVAC 功能码 0x180A，0~100%。"
+}

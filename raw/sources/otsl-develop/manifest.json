@@ -1,0 +1,224 @@
+{
+  "description": "OTSL 物模型版本包清单（manifest）：云服务发布与网关/APP 升级协商的唯一版本入口。pkgVersion 为整包语义化版本，profiles 列出每个 Profile 当前 profileVersion（设备迁移的绑定锚点）。本文件由发布流水线在打包时生成（profileVersion 源在各 Profile 文件），其 sha256/perFileHash 与签名亦在打包阶段计算，源仓库不内联。",
+  "schemaVersion": "1.0",
+  "pkgVersion": "1.1.0",
+  "releaseChannel": "stable",
+  "releasedAt": "2026-06-17",
+  "minGatewayFw": "1.0.0",
+  "compatPolicy": {
+    "rule": "additive-only",
+    "comment": "已发布 (pid,capId) 永不变更；破坏性需求一律走新 capId/新 mappingId/新 profileId + 旧条目 deprecated，绝不原地改。故升级几乎恒为 MINOR（纯增量），向前向后兼容。",
+    "unknownIdHandling": "ignore-silently"
+  },
+  "schemaFloor": {
+    "capIdMap": "1.4",
+    "modelRegistry": "1.3"
+  },
+  "checksum": {
+    "algo": "sha256",
+    "note": "整包及各文件哈希由发布流水线打包时计算并签名，源仓库不内联（避免每次编辑产生哈希抖动）。"
+  },
+  "counts": {
+    "caps": 86,
+    "capIdMap": 86,
+    "mappingsZigbee": 16,
+    "mappingsUart": 37,
+    "mappingsWifi": 2,
+    "templates": 32,
+    "profiles": 48
+  },
+  "profiles": [
+    {
+      "profileId": "ORV.CURTAIN.MOTOR.M312680CF5CCA4130BCB34DBACDA8A413",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.CURTAIN.MOTOR.M428F8CAF93574815BE1A98FA6732C3EA",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.CURTAIN.MOTOR.M43176A649EF44DBF94391E43936F82AC",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.CURTAIN.SHEER.MBAF22111A0824E07A07514CB009D19F9",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.CURTAIN.TUBULAR.M0000000076",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.HVAC.S350L",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.HVAC.V180PRO",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M00000008E5",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M00000008E6",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M0043F910A7374DB48B27C25EE5FF77B9",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M0C33CBCD224345E2AEDE09ED62E40B24",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M13DA53959FCA4BC881242A39733EA7CC",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M294339FDC9B04613BB6CF1569305B78C",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M71B94D0309094D1E9C678E4C21BBF878",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.M872BB12D20AF472F865105C5F4DC9223",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.MA4BD2E25D87B4ACA975D6E8101C03DBF",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.MF4CB9031811D437A8E7B102F010F1E3E",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.CCT.MF731C19A484C419282051494CEECD66A",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.DIM.M1A20628504BF48C88ED698FE96B7867C",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.DIM.M5C6F32D7DA624E2AB1E328D5894E176D",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.LIGHT.DIM.MCB7CE9FE2CB147E69C5EA700B39B3D5B",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.PANEL.MIXPAD.M2400000848",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.PANEL.MIXPAD.M2400000849",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.BACH.4K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.BACH.8K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.C1.1K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.C1.2K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.C1.3K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.GAUSS.1K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.GAUSS.2K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.GAUSS.3K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.GAUSS.4K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.HIDDEN.NW.4K3R",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.INWALL.SF.2R",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.MIX.FB.1K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.MIX.FB.2K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.MIX.FB.3K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.MIX.TL.1K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.MIX.TL.2K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.MIX.TL.3K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.MIX.TL.4K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.RELAY.UART.M4000000009",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.S1.2K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.S1.4K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.S1.8K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.TP.1K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.TP.2K",
+      "profileVersion": "1.0.0"
+    },
+    {
+      "profileId": "ORV.SW.TP.3K",
+      "profileVersion": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pid": "ContactState",
+  "type": "property",
+  "access": "r",
+  "dataType": "enum",
+  "values": [
+    "open",
+    "closed"
+  ],
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.contactState",
+  "comment": "门磁。"
+}

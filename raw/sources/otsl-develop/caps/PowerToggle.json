@@ -1,0 +1,9 @@
+{
+  "pid": "PowerToggle",
+  "type": "command",
+  "dataType": "bool",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.powerToggle",
+  "comment": "翻转：下发后将继电器当前通断状态取反（开↔关）。对应继电器服务(serverId=112) eid=4 单路翻转命令；仅有下行、无独立状态，状态经 Power 上报。"
+}

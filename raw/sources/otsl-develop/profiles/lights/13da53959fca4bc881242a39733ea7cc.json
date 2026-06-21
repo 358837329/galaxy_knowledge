@@ -1,0 +1,24 @@
+{
+  "description": "欧瑞博『智能磁吸射灯（S 系列）』色温灯：ZigBee，色温 2700K~6000K，默认开/亮度 70%/色温 6000K，缓亮/缓灭 2s。",
+  "profileId": "ORV.LIGHT.CCT.M13DA53959FCA4BC881242A39733EA7CC",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.LIGHT.CCT",
+  "modelId": "13da53959fca4bc881242a39733ea7cc",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.light.magneticS",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "ColorTemp",
+          "range": {
+            "min": 2700,
+            "max": 6000
+          }
+        }
+      ]
+    }
+  ]
+}

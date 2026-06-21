@@ -1,0 +1,10 @@
+{
+  "pid": "Relay",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.relay",
+  "comment": "继电器回路（保留能力）。通常开关继电器已统一使用 Power 能力。"
+}

@@ -1,0 +1,10 @@
+{
+  "pid": "CurtainPanelWidth",
+  "type": "property",
+  "access": "rw",
+  "dataType": "int8",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.curtainPanelWidth",
+  "comment": "窗帘叶片宽度"
+}

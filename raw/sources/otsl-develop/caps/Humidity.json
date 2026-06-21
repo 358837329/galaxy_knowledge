@@ -1,0 +1,11 @@
+{
+  "pid": "Humidity",
+  "type": "property",
+  "access": "r",
+  "dataType": "float",
+  "unit": "%RH",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.humidity",
+  "comment": "湿度。"
+}

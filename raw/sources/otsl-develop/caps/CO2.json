@@ -1,0 +1,11 @@
+{
+  "pid": "CO2",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint16",
+  "unit": "ppm",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.co2",
+  "comment": "CO2浓度。"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "PowerOnState",
+  "mappingId": "MAP.PowerOnState.ZB.Std",
+  "pid": "PowerOnState",
+  "type": "property",
+  "dataType": "enum",
+  "protocol": "zigbee",
+  "default": true
+}

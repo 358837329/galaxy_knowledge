@@ -1,0 +1,21 @@
+{
+  "description": "Brightness",
+  "mappingId": "MAP.Brightness.ZB.Std",
+  "pid": "Brightness",
+  "type": "property",
+  "dataType": "uint8",
+  "protocol": "zigbee",
+  "default": true,
+  "cluster": "0x0008",
+  "downlink": {
+    "cmd": "0x04",
+    "encodeExpr": "[round(value*254/100),0x00,0x0A]"
+  },
+  "uplink": {
+    "attr": "0x0000",
+    "decodeExpr": "round(raw*100/254)"
+  },
+  "readProperty": {
+    "attr": "0x0000"
+  }
+}

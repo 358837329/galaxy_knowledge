@@ -1,0 +1,48 @@
+{
+  "description": "欧瑞博『高斯智能开关（四开）』（泰凌微芯片）：ZigBee，EP1 面板（6 按键）+ EP2~EP5 继电器 4 路；按键 5~6 为情景键，默认不绑定继电器。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.GAUSS.4K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.6K4R",
+  "modelId": "b46325fe44e44700bf8ec33fb9321d82",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.gauss.4key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 5,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

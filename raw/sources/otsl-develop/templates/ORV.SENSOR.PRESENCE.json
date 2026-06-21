@@ -1,0 +1,21 @@
+{
+  "description": "毫米波人体存在传感器品类模板",
+  "templateId": "ORV.SENSOR.PRESENCE",
+  "category": "Sensor",
+  "nameI18n": "device.sensor.presence",
+  "icon": "sensorPresence",
+  "power": "wired",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Sensor",
+      "subDeviceType": "PresenceSensor",
+      "caps": [
+        "Presence",
+        "PresenceDistance",
+        "PresenceSensitivity",
+        "Illuminance"
+      ]
+    }
+  ]
+}

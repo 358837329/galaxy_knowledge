@@ -1,0 +1,14 @@
+{
+  "pid": "ColorMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "white",
+    "color"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.colorMode",
+  "comment": "色彩模式：white=白光模式（色温可调），color=彩光模式。"
+}

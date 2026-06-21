@@ -1,0 +1,10 @@
+{
+  "pid": "WaterSterilize",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.waterSterilize",
+  "comment": "热水杀菌开关：热水器（集成空调 ep4 热水子系统），HVAC 功能码 0x1806，0关(默认)/1开。功能码见《V系列内机-面板通信协议V2.0》热水段。"
+}

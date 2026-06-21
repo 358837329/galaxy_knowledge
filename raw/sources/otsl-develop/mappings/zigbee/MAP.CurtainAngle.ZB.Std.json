@@ -1,0 +1,21 @@
+{
+  "description": "ZCL 叶片角度↔倾斜百分比：下行 cmd 0x08(GoToTiltPercentage) 载荷[round(角度*100/rangeMax)]；上行 attr 0x0009。rangeMax 取 Profile 解析后的 CurtainAngle.range.max。",
+  "mappingId": "MAP.CurtainAngle.ZB.Std",
+  "pid": "CurtainAngle",
+  "type": "property",
+  "dataType": "int8",
+  "protocol": "zigbee",
+  "default": true,
+  "cluster": "0x0102",
+  "downlink": {
+    "cmd": "0x08",
+    "encodeExpr": "[round(value*100/rangeMax)]"
+  },
+  "uplink": {
+    "attr": "0x0009",
+    "decodeExpr": "round(raw*rangeMax/100)"
+  },
+  "readProperty": {
+    "attr": "0x0009"
+  }
+}

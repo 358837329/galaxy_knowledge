@@ -1,0 +1,16 @@
+{
+  "pid": "WaterTemp",
+  "type": "property",
+  "access": "r",
+  "dataType": "float",
+  "range": {
+    "min": 5,
+    "max": 75
+  },
+  "step": 1,
+  "unit": "℃",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.waterTemp",
+  "comment": "热水器出水温度（只读）：热水器（集成空调 ep4 热水子系统），HVAC 功能码 0x1802，5~75℃（默认45），精度0.01℃，线缆传输值×100。"
+}

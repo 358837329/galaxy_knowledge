@@ -1,0 +1,11 @@
+{
+  "pid": "CurrentTemp",
+  "type": "property",
+  "access": "r",
+  "dataType": "float",
+  "unit": "℃",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.currentTemp",
+  "comment": "当前温度。"
+}

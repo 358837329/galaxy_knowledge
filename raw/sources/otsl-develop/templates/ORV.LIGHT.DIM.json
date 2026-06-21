@@ -1,0 +1,21 @@
+{
+  "description": "调光灯品类模板：含 Power/Brightness 控制 + PowerOnState 断电记忆 + TransitionOnTime/TransitionOffTime 渐变时长配置。",
+  "templateId": "ORV.LIGHT.DIM",
+  "category": "Light",
+  "nameI18n": "device.light.dim",
+  "icon": "lightDim",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Light",
+      "subDeviceType": "DimmableLight",
+      "caps": [
+        "Power",
+        "Brightness",
+        "PowerOnState",
+        "TransitionOnTime",
+        "TransitionOffTime"
+      ]
+    }
+  ]
+}

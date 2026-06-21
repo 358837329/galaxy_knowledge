@@ -1,0 +1,19 @@
+{
+  "description": "卷帘品类模板",
+  "templateId": "ORV.CURTAIN.ROLLER",
+  "category": "Curtain",
+  "nameI18n": "device.curtain.roller",
+  "icon": "curtainRoller",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Curtain",
+      "subDeviceType": "CurtainMotor",
+      "caps": [
+        "CurtainPosition",
+        "CurtainAction",
+        "CurtainReverse"
+      ]
+    }
+  ]
+}

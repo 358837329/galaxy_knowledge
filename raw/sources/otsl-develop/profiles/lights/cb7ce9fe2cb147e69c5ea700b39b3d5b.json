@@ -1,0 +1,10 @@
+{
+  "description": "欧瑞博『智能调光模块』调光灯：ZigBee，仅支持开关与亮度调节，无色温能力。默认开/亮度 70%，缓亮/缓灭 2s。",
+  "profileId": "ORV.LIGHT.DIM.MCB7CE9FE2CB147E69C5EA700B39B3D5B",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.LIGHT.DIM",
+  "modelId": "cb7ce9fe2cb147e69c5ea700b39b3d5b",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.light.dimModule"
+}

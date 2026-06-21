@@ -1,0 +1,15 @@
+{
+  "pid": "ColorRGB",
+  "type": "property",
+  "access": "rw",
+  "dataType": "struct",
+  "fields": {
+    "r": "uint8",
+    "g": "uint8",
+    "b": "uint8"
+  },
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.colorRgb",
+  "comment": "彩灯颜色：RGB 888 结构体。"
+}

@@ -1,0 +1,20 @@
+{
+  "description": "一键 SOS 紧急按钮品类模板",
+  "templateId": "ORV.SOS",
+  "category": "Alarm",
+  "nameI18n": "device.sos",
+  "icon": "sos",
+  "power": "battery",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "SecuritySensor",
+      "subDeviceType": "SosButton",
+      "caps": [
+        "SosAlarm",
+        "BatteryLevel",
+        "LowBattery"
+      ]
+    }
+  ]
+}

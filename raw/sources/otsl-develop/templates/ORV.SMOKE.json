@@ -1,0 +1,23 @@
+{
+  "description": "烟雾报警器品类模板",
+  "templateId": "ORV.SMOKE",
+  "category": "Alarm",
+  "nameI18n": "device.smoke",
+  "icon": "smoke",
+  "power": "battery",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "SecuritySensor",
+      "subDeviceType": "SmokeDetector",
+      "caps": [
+        "SmokeAlarm",
+        "SmokeDensity",
+        "SelfTest",
+        "BatteryLevel",
+        "LowBattery",
+        "FaultAlarm"
+      ]
+    }
+  ]
+}

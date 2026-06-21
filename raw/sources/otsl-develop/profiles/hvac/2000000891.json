@@ -1,0 +1,108 @@
+{
+  "description": "欧瑞博『集成空调 V180 Pro』暖通一体机 Profile：UART(serverId=246) 接入，五端点；能力与功能码 1:1 对应。未启用能耗统计。",
+  "profileId": "ORV.HVAC.V180PRO",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.HVAC.INTEGRATED",
+  "modelId": "2000000891",
+  "manufacturer": "ORVIBO",
+  "protocol": "uart",
+  "nameI18n": "device.hvac.v180pro",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "AirConMode",
+          "values": [
+            "cool",
+            "heat",
+            "fan",
+            "dry",
+            "quickHeat"
+          ]
+        },
+        {
+          "pid": "AcFanMode",
+          "values": [
+            "auto",
+            "quiet",
+            "strong",
+            "stepless"
+          ]
+        },
+        {
+          "pid": "TargetTemp",
+          "range": {
+            "min": 10,
+            "max": 32
+          },
+          "rangeByMode": {
+            "dependsOn": "AirConMode",
+            "ranges": {
+              "cool": {
+                "min": 16,
+                "max": 32
+              },
+              "heat": {
+                "min": 10,
+                "max": 30
+              },
+              "quickHeat": {
+                "min": 10,
+                "max": 30
+              }
+            },
+            "appliesWhen": [
+              "cool",
+              "heat",
+              "quickHeat"
+            ],
+            "comment": "以产品手册为准：制冷 16~32℃、制热 10~30℃；功能码表 0x0C04 标注的 5~30℃ 为协议级范围，制冷上限按产品取 32℃。送风/除湿模式不支持温度设置。"
+          }
+        },
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "TargetTemp",
+          "range": {
+            "min": 10,
+            "max": 30
+          },
+          "default": 20
+        },
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "disabledCaps": [
+    "ep5.EnergyStat"
+  ]
+}

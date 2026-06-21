@@ -1,0 +1,21 @@
+{
+  "description": "室外温度上报（只读）：功能码 0x0454，上行 raw/10，范围-40~70℃。",
+  "mappingId": "MAP.OutdoorTemp.UART",
+  "pid": "OutdoorTemp",
+  "type": "property",
+  "dataType": "float",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0454",
+  "length": 2,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw / 10"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

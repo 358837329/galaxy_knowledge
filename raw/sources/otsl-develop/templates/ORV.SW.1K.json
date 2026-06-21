@@ -1,0 +1,50 @@
+{
+  "description": "一键智能开关品类模板（新端点模型）：EP1 开关面板本体（1 按键），EP2 为 1 路继电器（deviceType=Relay，默认子类型 OnOffLight）。默认绑定按键 1 单击切换继电器 1。",
+  "templateId": "ORV.SW.1K",
+  "category": "Switch",
+  "nameI18n": "device.switch.1key",
+  "icon": "switch1",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "KeyPanel",
+      "subDeviceType": "OneKeyPanel",
+      "nameI18n": "device.panel",
+      "caps": [
+        "Keys",
+        "KeyPress"
+      ],
+      "capParams": {
+        "Keys": {
+          "keyCount": 1,
+          "keys": [
+            {
+              "index": 0,
+              "nameI18n": "device.key.n1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ep": 2,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n1",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    }
+  ],
+  "defaultBinding": [
+    {
+      "trigger": "ep1.KeyPress[keyIndex=0].single",
+      "action": {
+        "type": "local",
+        "target": "ep2.Power",
+        "value": "toggle"
+      }
+    }
+  ]
+}

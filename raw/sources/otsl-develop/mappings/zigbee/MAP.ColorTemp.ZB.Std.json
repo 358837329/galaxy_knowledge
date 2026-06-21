@@ -1,0 +1,9 @@
+{
+  "description": "ColorTemp",
+  "mappingId": "MAP.ColorTemp.ZB.Std",
+  "pid": "ColorTemp",
+  "type": "property",
+  "dataType": "uint16",
+  "protocol": "zigbee",
+  "default": true
+}

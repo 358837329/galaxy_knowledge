@@ -1,0 +1,48 @@
+{
+  "description": "欧瑞博『MixSwitch · Bach 智能开关（四键）』（降本版）：ZigBee，EP1 面板（4 按键）+ EP2~EP5 继电器 4 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.BACH.4K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.4K",
+  "modelId": "0000000865",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.bach.4key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 5,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "description": "TransitionOffTime",
+  "mappingId": "MAP.TransitionOffTime.ZB.Std",
+  "pid": "TransitionOffTime",
+  "type": "property",
+  "dataType": "uint16",
+  "protocol": "zigbee",
+  "default": true
+}

@@ -1,0 +1,24 @@
+{
+  "description": "新风系统品类模板",
+  "templateId": "ORV.FRESHAIR",
+  "category": "FreshAir",
+  "nameI18n": "device.freshair",
+  "icon": "freshair",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "FreshAir",
+      "subDeviceType": "FreshAir",
+      "caps": [
+        "Power",
+        "FreshAirMode",
+        "FreshAirSpeed",
+        "FilterLife",
+        "PM25",
+        "CO2",
+        "HeatExchange",
+        "Temperature"
+      ]
+    }
+  ]
+}

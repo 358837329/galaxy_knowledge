@@ -1,0 +1,11 @@
+{
+  "pid": "EnergyStat",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint32",
+  "unit": "kW·h",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.energyStat",
+  "comment": "累计能耗上报：HVAC 功能码 0x045A，精度0.1kW·h（×10 传输）。"
+}

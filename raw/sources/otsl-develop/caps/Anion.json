@@ -1,0 +1,10 @@
+{
+  "pid": "Anion",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.anion",
+  "comment": "负离子杀菌开关：空调，HVAC 功能码 0x0332，0关(默认)/1开。"
+}

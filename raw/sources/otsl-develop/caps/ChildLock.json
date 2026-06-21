@@ -1,0 +1,10 @@
+{
+  "pid": "ChildLock",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.childLock",
+  "comment": "童锁。"
+}

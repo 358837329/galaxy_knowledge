@@ -1,0 +1,11 @@
+{
+  "pid": "Temperature",
+  "type": "property",
+  "access": "r",
+  "dataType": "float",
+  "unit": "℃",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.temperature",
+  "comment": "温度。"
+}

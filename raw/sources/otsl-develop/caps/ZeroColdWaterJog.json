@@ -1,0 +1,10 @@
+{
+  "pid": "ZeroColdWaterJog",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.zeroColdWaterJog",
+  "comment": "零冷水点动开关：HVAC 功能码 0x180B，0关/1开。"
+}

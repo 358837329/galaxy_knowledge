@@ -1,0 +1,16 @@
+{
+  "pid": "TargetTemp",
+  "type": "property",
+  "access": "rw",
+  "dataType": "float",
+  "range": {
+    "min": 16,
+    "max": 32
+  },
+  "step": 0.5,
+  "unit": "℃",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.targetTemp",
+  "comment": "设定温度。"
+}

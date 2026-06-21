@@ -1,0 +1,20 @@
+{
+  "description": "梦幻帘/光影帘品类模板（ZigBee Window Covering）：开/关/停 + 百分比行程 + 叶片角度（0~170°）+ 电机转向。",
+  "templateId": "ORV.CURTAIN.SHEER",
+  "category": "Curtain",
+  "nameI18n": "device.curtain.sheer",
+  "icon": "curtainSheer",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Curtain",
+      "subDeviceType": "DreamCurtain",
+      "caps": [
+        "CurtainAction",
+        "CurtainPosition",
+        "CurtainAngle",
+        "CurtainReverse"
+      ]
+    }
+  ]
+}

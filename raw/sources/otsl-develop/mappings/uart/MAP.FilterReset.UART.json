@@ -1,0 +1,18 @@
+{
+  "description": "新风滤网清洗重置：功能码 0x0C25，命令固定写 1。",
+  "mappingId": "MAP.FilterReset.UART",
+  "pid": "FilterReset",
+  "type": "command",
+  "dataType": "bool",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0C25",
+  "length": 2,
+  "access": "w",
+  "downlink": {
+    "cmdType": "0x17",
+    "cmdId": "0x0002",
+    "encodeExpr": "1"
+  }
+}

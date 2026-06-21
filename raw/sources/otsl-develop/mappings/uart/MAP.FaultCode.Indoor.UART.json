@@ -1,0 +1,21 @@
+{
+  "description": "内机故障码（只读）：功能码 0x0C42 空调故障码，2×N 字节，支持一次性上报多个故障码。每 2 字节：byte1 内机地址、byte2 故障码（《V180故障码》内机部分：空调 1~16 / 新风 129~131）。按故障码所属设备分发到 ep1 空调 / ep3 新风。",
+  "mappingId": "MAP.FaultCode.Indoor.UART",
+  "pid": "FaultCode",
+  "type": "property",
+  "dataType": "struct",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0C42",
+  "length": 2,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "groupByAddr(pairs(bytes)) -> {eventList: [{addr: hex(byte1), alarm: [byte2...]}]}（每2字节=内机地址+故障码，按 addr 归并同一地址的多个故障码为 alarm 数组，addr 取 byte1 的十六进制字符串；网关按 code 的《V180故障码》设备归属路由：空调码1~16→ep1，新风码129~131→ep3；正常无故障 eventList 为空）"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

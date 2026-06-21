@@ -1,0 +1,15 @@
+{
+  "pid": "FanMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "normal",
+    "natural",
+    "sleep"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.fanMode",
+  "comment": "风扇模式。"
+}

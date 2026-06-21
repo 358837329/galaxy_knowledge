@@ -1,0 +1,24 @@
+{
+  "description": "空调品类模板",
+  "templateId": "ORV.AIRCON",
+  "category": "AirConditioner",
+  "nameI18n": "device.aircon",
+  "icon": "aircon",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "AirConditioner",
+      "subDeviceType": "AirConditioner",
+      "caps": [
+        "Power",
+        "AirConMode",
+        "TargetTemp",
+        "CurrentTemp",
+        "AirConFanSpeed",
+        "SwingMode",
+        "EcoMode",
+        "ChildLock"
+      ]
+    }
+  ]
+}

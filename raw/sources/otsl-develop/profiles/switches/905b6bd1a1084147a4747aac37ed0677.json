@@ -1,0 +1,39 @@
+{
+  "description": "欧瑞博『高斯智能开关（三开）』（飞比3.0）：ZigBee，EP1 面板（3 按键）+ EP2~EP4 继电器 3 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.GAUSS.3K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.3K",
+  "modelId": "905b6bd1a1084147a4747aac37ed0677",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.gauss.3key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

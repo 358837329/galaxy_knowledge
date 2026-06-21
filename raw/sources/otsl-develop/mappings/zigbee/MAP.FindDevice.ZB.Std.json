@@ -1,0 +1,14 @@
+{
+  "description": "Identify cluster 实现 FindDevice",
+  "mappingId": "MAP.FindDevice.ZB.Std",
+  "pid": "FindDevice",
+  "type": "command",
+  "dataType": "bool",
+  "protocol": "zigbee",
+  "default": true,
+  "cluster": "0x0003",
+  "downlink": {
+    "cmd": "0x00",
+    "encodeExpr": "[low(10),high(10)]"
+  }
+}

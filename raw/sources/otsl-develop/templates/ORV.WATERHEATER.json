@@ -1,0 +1,21 @@
+{
+  "description": "热水器品类模板",
+  "templateId": "ORV.WATERHEATER",
+  "category": "WaterHeater",
+  "nameI18n": "device.waterheater",
+  "icon": "waterheater",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "WaterHeater",
+      "subDeviceType": "WaterHeater",
+      "caps": [
+        "Power",
+        "WaterTemp",
+        "WaterMode",
+        "WaterRemain",
+        "ChildLock"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "description": "百叶窗品类模板",
+  "templateId": "ORV.CURTAIN.VENETIAN",
+  "category": "Curtain",
+  "nameI18n": "device.curtain.venetian",
+  "icon": "curtainVenetian",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Curtain",
+      "subDeviceType": "VenetianBlind",
+      "caps": [
+        "CurtainPosition",
+        "CurtainAction",
+        "CurtainAngle",
+        "CurtainReverse"
+      ]
+    }
+  ]
+}

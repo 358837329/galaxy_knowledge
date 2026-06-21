@@ -1,0 +1,31 @@
+{
+  "description": "空调风速复合映射：功能码 0x0C02。0自动/1静音/2强劲/101~200无级(值-100)。AcFanMode/AcFanLevel 共编码；线序见《内机-面板通信协议》。",
+  "mappingId": "MAP.AcFan.UART",
+  "pid": "AcFanLevel",
+  "type": "property",
+  "dataType": "uint8",
+  "protocol": "uart",
+  "default": false,
+  "composite": true,
+  "pids": [
+    "AcFanMode",
+    "AcFanLevel"
+  ],
+  "serviceId": "0x000000F6",
+  "attrId": "0x0C02",
+  "length": 2,
+  "access": "rw",
+  "downlink": {
+    "cmdType": "0x17",
+    "cmdId": "0x0002",
+    "encodeExpr": "AcFanMode=='auto' ? 0 : AcFanMode=='quiet' ? 1 : AcFanMode=='strong' ? 2 : (100 + AcFanLevel)"
+  },
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw==0 ? {AcFanMode:'auto'} : raw==1 ? {AcFanMode:'quiet'} : raw==2 ? {AcFanMode:'strong'} : {AcFanMode:'stepless', AcFanLevel:(raw-100<1?1:raw-100)}"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

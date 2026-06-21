@@ -1,0 +1,11 @@
+{
+  "pid": "KeyBinding",
+  "type": "property",
+  "access": "rw",
+  "dataType": "array",
+  "itemSchema": "bindingRule",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.keyBinding",
+  "comment": "按键绑定：定义按键事件到目标设备/能力的联动规则。"
+}

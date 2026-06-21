@@ -1,0 +1,124 @@
+{
+  "description": "六键四路智能开关品类模板（新端点模型）：EP1 开关面板本体（6 按键），EP2~EP5 为 4 路继电器（deviceType=Relay，默认子类型 OnOffLight）。默认按键 1~4 单击切换继电器 1~4；按键 5~6 默认不绑定，留作情景键。",
+  "templateId": "ORV.SW.6K4R",
+  "category": "Switch",
+  "nameI18n": "device.switch.6key4relay",
+  "icon": "switch6",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "KeyPanel",
+      "subDeviceType": "SixKeyPanel",
+      "nameI18n": "device.panel",
+      "caps": [
+        "Keys",
+        "KeyPress"
+      ],
+      "capParams": {
+        "Keys": {
+          "keyCount": 6,
+          "keys": [
+            {
+              "index": 0,
+              "nameI18n": "device.key.n1"
+            },
+            {
+              "index": 1,
+              "nameI18n": "device.key.n2"
+            },
+            {
+              "index": 2,
+              "nameI18n": "device.key.n3"
+            },
+            {
+              "index": 3,
+              "nameI18n": "device.key.n4"
+            },
+            {
+              "index": 4,
+              "nameI18n": "device.key.n5"
+            },
+            {
+              "index": 5,
+              "nameI18n": "device.key.n6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ep": 2,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n1",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 3,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n2",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 4,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n3",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 5,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n4",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    }
+  ],
+  "defaultBinding": [
+    {
+      "trigger": "ep1.KeyPress[keyIndex=0].single",
+      "action": {
+        "type": "local",
+        "target": "ep2.Power",
+        "value": "toggle"
+      }
+    },
+    {
+      "trigger": "ep1.KeyPress[keyIndex=1].single",
+      "action": {
+        "type": "local",
+        "target": "ep3.Power",
+        "value": "toggle"
+      }
+    },
+    {
+      "trigger": "ep1.KeyPress[keyIndex=2].single",
+      "action": {
+        "type": "local",
+        "target": "ep4.Power",
+        "value": "toggle"
+      }
+    },
+    {
+      "trigger": "ep1.KeyPress[keyIndex=3].single",
+      "action": {
+        "type": "local",
+        "target": "ep5.Power",
+        "value": "toggle"
+      }
+    }
+  ]
+}

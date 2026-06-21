@@ -1,0 +1,16 @@
+{
+  "description": "底壳继电器翻转：继电器服务 serverId=112，下行 EXEC_COMMAND(0x17) 翻转命令 eid=4，内容 [继电器编号 relayNo]，将本路继电器当前通断取反；命令无独立状态，翻转后的新状态经 MAP.Power.UART.Relay 上报。relayNo 取本端点继电器编号。",
+  "mappingId": "MAP.PowerToggle.UART.Relay",
+  "pid": "PowerToggle",
+  "type": "command",
+  "dataType": "bool",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x00000070",
+  "access": "w",
+  "downlink": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004",
+    "encodeExpr": "[relayNo]"
+  }
+}

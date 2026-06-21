@@ -1,0 +1,16 @@
+{
+  "pid": "PowerOnState",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "on",
+    "off",
+    "keep"
+  ],
+  "default": "keep",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.powerOnState",
+  "comment": "断电记忆：来电后状态。on=强制开，off=强制关，keep=保持断电前状态。"
+}

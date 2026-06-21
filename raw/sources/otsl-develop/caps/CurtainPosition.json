@@ -1,0 +1,15 @@
+{
+  "pid": "CurtainPosition",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint8",
+  "range": {
+    "min": 0,
+    "max": 100
+  },
+  "unit": "%",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.curtainPosition",
+  "comment": "窗帘位置。"
+}

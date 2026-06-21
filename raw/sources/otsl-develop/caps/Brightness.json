@@ -1,0 +1,15 @@
+{
+  "pid": "Brightness",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint8",
+  "range": {
+    "min": 1,
+    "max": 100
+  },
+  "unit": "%",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.brightness",
+  "comment": "亮度：1~100% 无级调节，适用于调光灯。"
+}

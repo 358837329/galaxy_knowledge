@@ -1,0 +1,10 @@
+{
+  "pid": "WaterForceHeat",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.waterForceHeat",
+  "comment": "强制加热开关：热水器（集成空调 ep4 热水子系统），HVAC 功能码 0x180E（《V系列内机-面板通信协议V2.0》热水段新增，V180 Pro/S350L 均支持），0x0000关(默认)/0x0001开。"
+}

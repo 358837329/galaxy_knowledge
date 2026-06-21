@@ -1,0 +1,30 @@
+{
+  "description": "欧瑞博『Touch Pro 智能开关（二开）』：ZigBee，EP1 面板（2 按键）+ EP2~EP3 继电器 2 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.TP.2K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.2K",
+  "modelId": "a25b2cdd8c7347d0b450e86815ecaaef",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.tp.2key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

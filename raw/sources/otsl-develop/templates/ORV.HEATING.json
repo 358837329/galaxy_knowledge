@@ -1,0 +1,22 @@
+{
+  "description": "地暖控制器品类模板",
+  "templateId": "ORV.HEATING",
+  "category": "FloorHeating",
+  "nameI18n": "device.heating",
+  "icon": "heating",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "FloorHeating",
+      "subDeviceType": "FloorHeating",
+      "caps": [
+        "Power",
+        "TargetTemp",
+        "CurrentTemp",
+        "HeatingMode",
+        "HeatingWaterTemp",
+        "ChildLock"
+      ]
+    }
+  ]
+}

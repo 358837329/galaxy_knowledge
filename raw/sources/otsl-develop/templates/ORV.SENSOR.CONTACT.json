@@ -1,0 +1,21 @@
+{
+  "description": "门窗磁传感器品类模板",
+  "templateId": "ORV.SENSOR.CONTACT",
+  "category": "Sensor",
+  "nameI18n": "device.sensor.contact",
+  "icon": "sensorContact",
+  "power": "battery",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Sensor",
+      "subDeviceType": "ContactSensor",
+      "caps": [
+        "ContactState",
+        "TamperAlarm",
+        "BatteryLevel",
+        "LowBattery"
+      ]
+    }
+  ]
+}

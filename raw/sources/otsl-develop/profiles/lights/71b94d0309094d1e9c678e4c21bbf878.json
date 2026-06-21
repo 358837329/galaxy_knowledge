@@ -1,0 +1,24 @@
+{
+  "description": "欧瑞博『S0 智能筒灯』色温灯：ZigBee，色温 2700K~6000K，默认开/亮度 70%/色温 6000K，缓亮/缓灭 2s。",
+  "profileId": "ORV.LIGHT.CCT.M71B94D0309094D1E9C678E4C21BBF878",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.LIGHT.CCT",
+  "modelId": "71b94d0309094d1e9c678e4c21bbf878",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.light.s0Downlight",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "ColorTemp",
+          "range": {
+            "min": 2700,
+            "max": 6000
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "pid": "FanTimer",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint16",
+  "range": {
+    "min": 0,
+    "max": 1440
+  },
+  "unit": "min",
+  "sceneSupported": false,
+  "scheduleSupported": true,
+  "descI18n": "cap.fanTimer",
+  "comment": "风扇定时关机。"
+}

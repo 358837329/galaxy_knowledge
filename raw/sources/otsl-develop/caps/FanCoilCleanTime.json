@@ -1,0 +1,10 @@
+{
+  "pid": "FanCoilCleanTime",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint32",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.fanCoilCleanTime",
+  "comment": "滤网清洁时间（内机滤网/风盘清洁时间戳）：HVAC 功能码 0x0C07，64 位时间戳（秒），可读写。设置=写入上一次清洁的时间戳；查询=读取上一次清洁时间。内机协议称『内机滤网清洁时间戳』、§2.8 称『风盘清洁时间』，同一功能码 0x0C07。"
+}

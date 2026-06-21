@@ -1,0 +1,13 @@
+{
+  "description": "欧瑞博『银河中控屏 MixPad S4』Profile：WiFi 云原生接入；仅智能语音（《MixPad型号》设置类功能仅『智能语音』，无音乐），用 disabledCaps 裁掉 Music。",
+  "profileId": "ORV.PANEL.MIXPAD.M2400000848",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.PANEL.MIXPAD",
+  "modelId": "2400000848",
+  "manufacturer": "ORVIBO",
+  "protocol": "wifi",
+  "nameI18n": "device.panel.mixpadS4",
+  "disabledCaps": [
+    "ep1.Music"
+  ]
+}

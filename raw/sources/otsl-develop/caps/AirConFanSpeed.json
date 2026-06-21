@@ -1,0 +1,17 @@
+{
+  "pid": "AirConFanSpeed",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "auto",
+    "low",
+    "mid",
+    "high",
+    "turbo"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.airConFanSpeed",
+  "comment": "空调风速。"
+}

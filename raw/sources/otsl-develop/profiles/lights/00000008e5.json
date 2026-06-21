@@ -1,0 +1,24 @@
+{
+  "description": "欧瑞博『银河智能柔光射灯』色温灯：ZigBee，色温 2700K~6000K，默认开/亮度 70%/色温 6000K，缓亮/缓灭 2s。",
+  "profileId": "ORV.LIGHT.CCT.M00000008E5",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.LIGHT.CCT",
+  "modelId": "00000008e5",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.light.galaxySpot",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "ColorTemp",
+          "range": {
+            "min": 2700,
+            "max": 6000
+          }
+        }
+      ]
+    }
+  ]
+}

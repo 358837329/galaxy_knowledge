@@ -1,0 +1,21 @@
+{
+  "description": "风扇品类模板",
+  "templateId": "ORV.FAN",
+  "category": "Fan",
+  "nameI18n": "device.fan",
+  "icon": "fan",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Fan",
+      "subDeviceType": "Fan",
+      "caps": [
+        "Power",
+        "FanSpeed",
+        "FanMode",
+        "FanOscillate",
+        "FanTimer"
+      ]
+    }
+  ]
+}

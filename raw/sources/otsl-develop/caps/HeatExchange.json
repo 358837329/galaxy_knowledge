@@ -1,0 +1,10 @@
+{
+  "pid": "HeatExchange",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.heatExchange",
+  "comment": "热交换。"
+}

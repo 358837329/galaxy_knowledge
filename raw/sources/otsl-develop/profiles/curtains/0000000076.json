@@ -1,0 +1,51 @@
+{
+  "description": "欧瑞博『35 ZigBee 智能管状电机』：ZigBee，可设卷帘/百叶帘/斑马帘/香格里拉帘；百叶帘叶片0~180°、香格里拉0~90°（步距30°）；限位设置、微调、电机转向、查找设备。",
+  "profileId": "ORV.CURTAIN.TUBULAR.M0000000076",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.CURTAIN.TUBULAR",
+  "modelId": "0000000076",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.curtain.tubular35",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "CurtainType",
+          "values": [
+            "rollerShade",
+            "venetianBlind",
+            "zebraBlind",
+            "shangrila"
+          ]
+        },
+        {
+          "pid": "CurtainAngle",
+          "range": {
+            "min": 0,
+            "max": 180
+          },
+          "rangeByType": {
+            "dependsOn": "CurtainType",
+            "ranges": {
+              "venetianBlind": {
+                "min": 0,
+                "max": 180
+              },
+              "shangrila": {
+                "min": 0,
+                "max": 90
+              }
+            },
+            "appliesWhen": [
+              "venetianBlind",
+              "shangrila"
+            ],
+            "comment": "卷帘/斑马帘无叶片角度；百叶帘0~180°、香格里拉0~90°，步距30°。斑马帘用微调上/下(CurtainMicroAdjust)。"
+          }
+        }
+      ]
+    }
+  ]
+}

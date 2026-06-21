@@ -1,0 +1,11 @@
+{
+  "pid": "OutdoorTemp",
+  "type": "property",
+  "access": "r",
+  "dataType": "float",
+  "unit": "℃",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.outdoorTemp",
+  "comment": "室外温度上报：HVAC 功能码 0x0454，×10 传输，范围-40~70℃。"
+}

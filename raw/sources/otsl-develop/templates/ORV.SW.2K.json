@@ -1,0 +1,72 @@
+{
+  "description": "两键智能开关品类模板（新端点模型）：EP1 开关面板本体（2 按键），EP2~EP3 为 2 路继电器（deviceType=Relay，默认子类型 OnOffLight）。默认绑定按键 i 单击切换继电器 i。",
+  "templateId": "ORV.SW.2K",
+  "category": "Switch",
+  "nameI18n": "device.switch.2key",
+  "icon": "switch2",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "KeyPanel",
+      "subDeviceType": "TwoKeyPanel",
+      "nameI18n": "device.panel",
+      "caps": [
+        "Keys",
+        "KeyPress"
+      ],
+      "capParams": {
+        "Keys": {
+          "keyCount": 2,
+          "keys": [
+            {
+              "index": 0,
+              "nameI18n": "device.key.n1"
+            },
+            {
+              "index": 1,
+              "nameI18n": "device.key.n2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ep": 2,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n1",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 3,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n2",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    }
+  ],
+  "defaultBinding": [
+    {
+      "trigger": "ep1.KeyPress[keyIndex=0].single",
+      "action": {
+        "type": "local",
+        "target": "ep2.Power",
+        "value": "toggle"
+      }
+    },
+    {
+      "trigger": "ep1.KeyPress[keyIndex=1].single",
+      "action": {
+        "type": "local",
+        "target": "ep3.Power",
+        "value": "toggle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "pid": "FreshAirSpeed",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.freshAirSpeed",
+  "comment": "新风风量。"
+}

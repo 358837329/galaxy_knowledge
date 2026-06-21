@@ -1,0 +1,23 @@
+{
+  "description": "ZCL 电机转向：写 Mode 属性 0x0017(map8) bit0 ReversedMotorDirection。",
+  "mappingId": "MAP.CurtainReverse.ZB.Std",
+  "pid": "CurtainReverse",
+  "type": "property",
+  "dataType": "bool",
+  "protocol": "zigbee",
+  "default": true,
+  "cluster": "0x0102",
+  "downlink": {
+    "attrWrite": "0x0017",
+    "dataType": "map8",
+    "bit": 0,
+    "encodeExpr": "value?1:0"
+  },
+  "uplink": {
+    "attr": "0x0017",
+    "decodeExpr": "(raw&0x01)!=0"
+  },
+  "readProperty": {
+    "attr": "0x0017"
+  }
+}

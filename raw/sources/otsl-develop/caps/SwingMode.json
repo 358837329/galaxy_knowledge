@@ -1,0 +1,16 @@
+{
+  "pid": "SwingMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "off",
+    "vertical",
+    "horizontal",
+    "both"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.swingMode",
+  "comment": "摆风模式。"
+}

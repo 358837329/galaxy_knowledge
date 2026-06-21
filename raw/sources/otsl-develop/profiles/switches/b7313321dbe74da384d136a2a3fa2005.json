@@ -1,0 +1,21 @@
+{
+  "description": "欧瑞博『MixSwitch 智能开关（一开）』（飞比3.0）：ZigBee，EP1 面板（1 按键）+ EP2 继电器 1 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.MIX.FB.1K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.1K",
+  "modelId": "b7313321dbe74da384d136a2a3fa2005",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.mixFb.1key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

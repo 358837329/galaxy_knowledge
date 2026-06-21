@@ -1,0 +1,21 @@
+{
+  "description": "温湿度传感器品类模板",
+  "templateId": "ORV.SENSOR.THP",
+  "category": "Sensor",
+  "nameI18n": "device.sensor.thp",
+  "icon": "sensorThp",
+  "power": "battery",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Sensor",
+      "subDeviceType": "TemperatureHumiditySensor",
+      "caps": [
+        "Temperature",
+        "Humidity",
+        "BatteryLevel",
+        "LowBattery"
+      ]
+    }
+  ]
+}

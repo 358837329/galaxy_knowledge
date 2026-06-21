@@ -1,0 +1,19 @@
+{
+  "pid": "SwingUpDown",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "off",
+    "swing",
+    "pos1",
+    "pos2",
+    "pos3",
+    "pos4",
+    "pos5"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.swingUpDown",
+  "comment": "上下扫风：HVAC 功能码 0x0C08。off关/swing扫风/pos1~pos5固定位置1~5。"
+}

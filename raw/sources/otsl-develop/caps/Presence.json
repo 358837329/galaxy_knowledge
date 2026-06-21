@@ -1,0 +1,10 @@
+{
+  "pid": "Presence",
+  "type": "property",
+  "access": "r",
+  "dataType": "bool",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.presence",
+  "comment": "存在状态。"
+}

@@ -1,0 +1,21 @@
+{
+  "description": "故障报警（只读，事件上报）：功能码 0x2402，2×N 字节，支持一次性上报多个故障码。每 2 字节：byte1 子系统分类（0x00 外机/主机，0x01~0x10 内机/空调，0x11 热水，0x12 地暖）、byte2 故障类型（见《V180故障码》）。主机 ep5 呈现全量；按 scope 同步分发到 ep2 地暖 / ep4 热水。",
+  "mappingId": "MAP.FaultCode.Report.UART",
+  "pid": "FaultCode",
+  "type": "property",
+  "dataType": "struct",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x2402",
+  "length": 2,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "groupByAddr(pairs(bytes)) -> {eventList: [{addr: hex(byte1), alarm: [byte2...]}]}（每2字节=子系统分类+故障类型，addr 取 byte1 的十六进制字符串：00外机/01-10内机/11热水/12地暖，按 addr 归并同分类的多个故障码为 alarm 数组；网关：主机 ep5 取全量，addr=12→ep2 地暖、addr=11→ep4 热水；正常无故障 eventList 为空）"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

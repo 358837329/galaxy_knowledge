@@ -1,0 +1,40 @@
+{
+  "description": "底壳继电器（UART 串口）品类模板：无面板，EP1~EP2 为 2 路继电器（deviceType=Relay，默认子类型 OnOffLight，可由用户改绑负载）。经继电器服务 serverId=112 实现无代码转换：开/关(eid=5)、翻转(eid=4)、断电记忆(eid=3)；relayNo=本端点继电器编号(1~2)。协议平台最多支持 4 路、可经 eid=1 读取继电器数量，本款 SKU 为 2 路。",
+  "templateId": "ORV.SW.RELAY.UART",
+  "category": "Switch",
+  "nameI18n": "device.switch.relayBase",
+  "icon": "switchModule",
+  "protocol": "uart",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n1",
+      "caps": [
+        "Power",
+        "PowerToggle",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 2,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n2",
+      "caps": [
+        "Power",
+        "PowerToggle",
+        "PowerOnState"
+      ]
+    }
+  ],
+  "capMappings": {
+    "ep1.Power": "MAP.Power.UART.Relay",
+    "ep1.PowerToggle": "MAP.PowerToggle.UART.Relay",
+    "ep1.PowerOnState": "MAP.PowerOnState.UART.Relay",
+    "ep2.Power": "MAP.Power.UART.Relay",
+    "ep2.PowerToggle": "MAP.PowerToggle.UART.Relay",
+    "ep2.PowerOnState": "MAP.PowerOnState.UART.Relay"
+  }
+}

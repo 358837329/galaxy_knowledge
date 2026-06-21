@@ -1,0 +1,21 @@
+{
+  "description": "主机运行模式上报（只读）：功能码 0x043B，3字节[主机地址, 状态码0~14]。",
+  "mappingId": "MAP.HostRunMode.UART",
+  "pid": "HostRunMode",
+  "type": "property",
+  "dataType": "uint8",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x043B",
+  "length": 3,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw & 0xFFFF（取 byte2_3 状态码，丢弃 byte1 主机地址）"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

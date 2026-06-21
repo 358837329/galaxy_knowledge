@@ -1,0 +1,18 @@
+{
+  "description": "普通灯（仅开关功能）品类模板：含 Power + PowerOnState 断电记忆。",
+  "templateId": "ORV.LIGHT.BASIC",
+  "category": "Light",
+  "nameI18n": "device.light.basic",
+  "icon": "lightBasic",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Light",
+      "subDeviceType": "OnOffLight",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    }
+  ]
+}

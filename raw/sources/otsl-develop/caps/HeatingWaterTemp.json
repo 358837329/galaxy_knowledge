@@ -1,0 +1,11 @@
+{
+  "pid": "HeatingWaterTemp",
+  "type": "property",
+  "access": "r",
+  "dataType": "float",
+  "unit": "℃",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.heatingWaterTemp",
+  "comment": "地暖水温。"
+}

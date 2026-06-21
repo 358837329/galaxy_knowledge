@@ -1,0 +1,21 @@
+{
+  "description": "室内湿度上传（只读）：功能码 0x0502，上行 raw（0~100%）。",
+  "mappingId": "MAP.Humidity.UART",
+  "pid": "Humidity",
+  "type": "property",
+  "dataType": "float",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0502",
+  "length": 2,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

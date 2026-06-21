@@ -1,0 +1,11 @@
+{
+  "description": "智能语音能力 WiFi 云原生映射：MixPad 为 WiFi 直连云设备，固件直接以 pid+value 交互，无 ZigBee/UART 帧转换（无 attrId/cmdType/encodeExpr）。云端透传 VoiceAssistant 布尔值。",
+  "mappingId": "MAP.VoiceAssistant.WiFi",
+  "pid": "VoiceAssistant",
+  "type": "property",
+  "dataType": "bool",
+  "protocol": "wifi",
+  "default": true,
+  "cloudNative": true,
+  "access": "rw"
+}

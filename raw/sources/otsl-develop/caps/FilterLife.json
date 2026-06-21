@@ -1,0 +1,11 @@
+{
+  "pid": "FilterLife",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint8",
+  "unit": "%",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.filterLife",
+  "comment": "滤网寿命。"
+}

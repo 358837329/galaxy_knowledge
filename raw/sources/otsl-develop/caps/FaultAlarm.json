@@ -1,0 +1,9 @@
+{
+  "pid": "FaultAlarm",
+  "type": "event",
+  "dataType": "bitmap",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.faultAlarm",
+  "comment": "故障告警。"
+}

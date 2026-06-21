@@ -1,0 +1,39 @@
+{
+  "description": "欧瑞博『MixSwitch 智能开关（三开）』（泰凌微芯片）：ZigBee，EP1 面板（3 按键）+ EP2~EP4 继电器 3 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.MIX.TL.3K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.3K",
+  "modelId": "3cf4b48740314221971b12c03cce2f3d",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.mixTl.3key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pid": "PresenceSensitivity",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint8",
+  "range": {
+    "min": 1,
+    "max": 10
+  },
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.presenceSensitivity",
+  "comment": "灵敏度。"
+}

@@ -1,0 +1,10 @@
+{
+  "pid": "FaultCode",
+  "type": "property",
+  "access": "r",
+  "dataType": "struct",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.faultCode",
+  "comment": "暖通故障码（状态）：当前生效故障，支持一次性上报多个故障码。值结构 {eventList:[{addr,alarm:[...]}]}——addr=故障来源地址（十六进制字符串，0x0C42 为内机地址 / 0x2402 为子系统分类码），alarm=该地址下同时生效的故障码数组（十进制），按 addr 归并；正常=eventList 为空。内机经 0x0C42、外机经 0x2402（byte1 分类外机/内机/热水/地暖），故障码含义见《V系列内机-面板通信协议V2.0》V180故障码表。"
+}

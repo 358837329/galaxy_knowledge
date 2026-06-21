@@ -1,0 +1,22 @@
+{
+  "description": "ZCL 行程百分比：下行 cmd 0x05(GoToLiftPercentage) 载荷[百分比]；上行 attr 0x0008(CurrentPositionLiftPercentage)。",
+  "mappingId": "MAP.CurtainPosition.ZB.Std",
+  "pid": "CurtainPosition",
+  "type": "property",
+  "dataType": "uint8",
+  "protocol": "zigbee",
+  "default": true,
+  "cluster": "0x0102",
+  "downlink": {
+    "cmd": "0x05",
+    "encodeExpr": "[value]"
+  },
+  "uplink": {
+    "attr": "0x0008",
+    "dataType": "uint8",
+    "decodeExpr": "raw"
+  },
+  "readProperty": {
+    "attr": "0x0008"
+  }
+}

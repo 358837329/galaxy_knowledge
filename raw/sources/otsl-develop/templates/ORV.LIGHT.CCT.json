@@ -1,0 +1,22 @@
+{
+  "description": "色温灯品类模板：含 Power/Brightness/ColorTemp 控制 + PowerOnState 断电记忆 + TransitionOnTime/TransitionOffTime 渐变时长配置；色温范围与默认值在 Profile 中按型号声明。",
+  "templateId": "ORV.LIGHT.CCT",
+  "category": "Light",
+  "nameI18n": "device.light.cct",
+  "icon": "lightCct",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Light",
+      "subDeviceType": "CctLight",
+      "caps": [
+        "Power",
+        "Brightness",
+        "ColorTemp",
+        "PowerOnState",
+        "TransitionOnTime",
+        "TransitionOffTime"
+      ]
+    }
+  ]
+}

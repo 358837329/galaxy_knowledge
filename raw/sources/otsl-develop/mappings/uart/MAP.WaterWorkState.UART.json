@@ -1,0 +1,27 @@
+{
+  "description": "热水器工作状态（只读）：功能码 0x1803，按 valueMap 解码（keepWarm=0/heating=1/ecoHeating=2/standby=3）。",
+  "mappingId": "MAP.WaterWorkState.UART",
+  "pid": "WaterWorkState",
+  "type": "property",
+  "dataType": "enum",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x1803",
+  "length": 2,
+  "access": "r",
+  "valueMap": {
+    "keepWarm": 0,
+    "heating": 1,
+    "ecoHeating": 2,
+    "standby": 3
+  },
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "valueMapInverse[raw]"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

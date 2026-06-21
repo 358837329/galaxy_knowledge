@@ -1,0 +1,16 @@
+{
+  "pid": "LedIndicator",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "off",
+    "follow",
+    "reverse",
+    "alwaysOn"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": false,
+  "descI18n": "cap.ledIndicator",
+  "comment": "指示灯模式（保留）。"
+}

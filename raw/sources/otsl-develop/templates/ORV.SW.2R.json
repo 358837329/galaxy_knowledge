@@ -1,0 +1,29 @@
+{
+  "description": "入墙式纯继电器开关模块品类模板：无面板按键，EP1~EP2 为 2 路继电器（deviceType=Relay，默认子类型 OnOffLight）。适用于隐藏安装的单火/零火开关模块。",
+  "templateId": "ORV.SW.2R",
+  "category": "Switch",
+  "nameI18n": "device.switch.relay2",
+  "icon": "switchModule",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n1",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 2,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n2",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    }
+  ]
+}

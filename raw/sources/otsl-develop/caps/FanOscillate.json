@@ -1,0 +1,10 @@
+{
+  "pid": "FanOscillate",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.fanOscillate",
+  "comment": "摆头开关。"
+}

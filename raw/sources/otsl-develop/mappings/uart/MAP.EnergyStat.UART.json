@@ -1,0 +1,21 @@
+{
+  "description": "能耗统计上报（只读）：功能码 0x045A，上行 raw/10（0.1kW·h 精度）。",
+  "mappingId": "MAP.EnergyStat.UART",
+  "pid": "EnergyStat",
+  "type": "property",
+  "dataType": "uint32",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x045A",
+  "length": 4,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw / 10"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

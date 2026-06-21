@@ -1,0 +1,39 @@
+{
+  "description": "欧瑞博『经典系列智能开关C1（三开）』：ZigBee，EP1 面板（3 按键）+ EP2~EP4 继电器 3 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.C1.3K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.3K",
+  "modelId": "cd2615bafa7d405585f816365c23bbd2",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.c1.3key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

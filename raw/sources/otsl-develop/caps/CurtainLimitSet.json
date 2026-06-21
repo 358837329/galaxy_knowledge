@@ -1,0 +1,14 @@
+{
+  "pid": "CurtainLimitSet",
+  "type": "command",
+  "dataType": "enum",
+  "values": [
+    "setOpenLimit",
+    "setCloseLimit",
+    "clearLimit"
+  ],
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.curtainLimitSet",
+  "comment": "窗帘限位设置：setOpenLimit设上限/setCloseLimit设下限/clearLimit清除限位。ZigBee 厂商自定义命令。"
+}

@@ -1,0 +1,132 @@
+{
+  "description": "集成空调（暖通一体机）品类模板：单 UART 设备展开为 空调/地暖/新风/热水/主机 五个端点子设备。每个端点能力与暖通服务(serverId=246)的功能码一一对应，通过 capMappings 绑定 UART 映射实现无代码转换。空调风速 AcFanMode+AcFanLevel 共映射到功能码 0x0C02，目标温度功能码 0x0C04 范围 5~30℃。",
+  "templateId": "ORV.HVAC.INTEGRATED",
+  "category": "HVAC",
+  "nameI18n": "device.hvac.integrated",
+  "icon": "hvac",
+  "protocol": "uart",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "AirConditioner",
+      "subDeviceType": "AirConditioner",
+      "nameI18n": "device.hvac.ac",
+      "caps": [
+        "Power",
+        "AirConMode",
+        "TargetTemp",
+        "AcFanMode",
+        "AcFanLevel",
+        "SwingUpDown",
+        "SwingLeftRight",
+        "Anion",
+        "FanCoilCleanTime",
+        "CurrentTemp",
+        "Humidity",
+        "FaultCode"
+      ]
+    },
+    {
+      "ep": 2,
+      "deviceType": "FloorHeating",
+      "subDeviceType": "FloorHeating",
+      "nameI18n": "device.hvac.fh",
+      "caps": [
+        "Power",
+        "TargetTemp",
+        "CurrentTemp",
+        "Humidity",
+        "FaultCode"
+      ]
+    },
+    {
+      "ep": 3,
+      "deviceType": "FreshAir",
+      "subDeviceType": "FreshAir",
+      "nameI18n": "device.hvac.fa",
+      "caps": [
+        "Power",
+        "FreshAirVolume",
+        "CO2",
+        "FilterReset",
+        "FaultCode"
+      ]
+    },
+    {
+      "ep": 4,
+      "deviceType": "WaterHeater",
+      "subDeviceType": "WaterHeater",
+      "nameI18n": "device.hvac.wh",
+      "caps": [
+        "Power",
+        "WaterTemp",
+        "WaterWorkState",
+        "WaterMode",
+        "WaterHeatTimeLeft",
+        "WaterRemain",
+        "ZeroColdWater",
+        "ZeroColdWaterDuration",
+        "ZeroColdWaterJog",
+        "ZeroColdWaterJogDuration",
+        "WaterSterilize",
+        "WaterForceHeat",
+        "FaultCode"
+      ]
+    },
+    {
+      "ep": 5,
+      "deviceType": "HvacHost",
+      "subDeviceType": "HvacHost",
+      "nameI18n": "device.hvac.host",
+      "caps": [
+        "CompressorFreq",
+        "EnergyStat",
+        "HostRunMode",
+        "OutdoorTemp",
+        "FaultCode"
+      ]
+    }
+  ],
+  "capMappings": {
+    "ep1.Power": "MAP.Power.UART.AC",
+    "ep1.AirConMode": "MAP.AirConMode.UART",
+    "ep1.TargetTemp": "MAP.TargetTemp.UART.AC",
+    "ep1.AcFanMode": "MAP.AcFan.UART",
+    "ep1.AcFanLevel": "MAP.AcFan.UART",
+    "ep1.SwingUpDown": "MAP.SwingUpDown.UART",
+    "ep1.SwingLeftRight": "MAP.SwingLeftRight.UART",
+    "ep1.Anion": "MAP.Anion.UART",
+    "ep1.FanCoilCleanTime": "MAP.FanCoilCleanTime.UART",
+    "ep1.CurrentTemp": "MAP.CurrentTemp.UART",
+    "ep1.Humidity": "MAP.Humidity.UART",
+    "ep1.FaultCode": "MAP.FaultCode.Indoor.UART",
+    "ep2.Power": "MAP.Power.UART.FH",
+    "ep2.TargetTemp": "MAP.TargetTemp.UART.FH",
+    "ep2.CurrentTemp": "MAP.CurrentTemp.UART",
+    "ep2.Humidity": "MAP.Humidity.UART",
+    "ep2.FaultCode": "MAP.FaultCode.Report.UART",
+    "ep3.Power": "MAP.Power.UART.FA",
+    "ep3.FreshAirVolume": "MAP.FreshAirVolume.UART",
+    "ep3.CO2": "MAP.CO2.UART",
+    "ep3.FilterReset": "MAP.FilterReset.UART",
+    "ep3.FaultCode": "MAP.FaultCode.Indoor.UART",
+    "ep4.Power": "MAP.Power.UART.WH",
+    "ep4.WaterTemp": "MAP.WaterTemp.UART",
+    "ep4.WaterWorkState": "MAP.WaterWorkState.UART",
+    "ep4.WaterMode": "MAP.WaterMode.UART",
+    "ep4.WaterHeatTimeLeft": "MAP.WaterHeatTimeLeft.UART",
+    "ep4.WaterRemain": "MAP.WaterRemain.UART",
+    "ep4.ZeroColdWater": "MAP.ZeroColdWater.UART",
+    "ep4.ZeroColdWaterDuration": "MAP.ZeroColdWaterDuration.UART",
+    "ep4.ZeroColdWaterJog": "MAP.ZeroColdWaterJog.UART",
+    "ep4.ZeroColdWaterJogDuration": "MAP.ZeroColdWaterJogDuration.UART",
+    "ep4.WaterSterilize": "MAP.WaterSterilize.UART",
+    "ep4.WaterForceHeat": "MAP.WaterForceHeat.UART",
+    "ep4.FaultCode": "MAP.FaultCode.Report.UART",
+    "ep5.CompressorFreq": "MAP.CompressorFreq.UART",
+    "ep5.EnergyStat": "MAP.EnergyStat.UART",
+    "ep5.HostRunMode": "MAP.HostRunMode.UART",
+    "ep5.OutdoorTemp": "MAP.OutdoorTemp.UART",
+    "ep5.FaultCode": "MAP.FaultCode.Report.UART"
+  }
+}

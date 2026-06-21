@@ -1,0 +1,30 @@
+{
+  "description": "底壳继电器断电记忆：继电器服务 serverId=112，下行用 SET_PROPERTY(0x14) 写属性 0x0003，按 valueMap 编码（on=0/off=1/keep=2）；一帧写全部 N 路，网关按 relayNo 填入对应字节。上行读属性 0x0003，按 relayNo 取本路字节经 valueMapInverse 还原。默认 off（关）。",
+  "mappingId": "MAP.PowerOnState.UART.Relay",
+  "pid": "PowerOnState",
+  "type": "property",
+  "dataType": "enum",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x00000070",
+  "attrId": "0x0003",
+  "length": 1,
+  "access": "rw",
+  "valueMap": {
+    "on": 0,
+    "off": 1,
+    "keep": 2
+  },
+  "downlink": {
+    "cmdType": "0x14",
+    "encodeExpr": "valueMap[value]"
+  },
+  "uplink": {
+    "cmdType": "0x95",
+    "decodeExpr": "valueMapInverse[raw]"
+  },
+  "readProperty": {
+    "cmdType": "0x15",
+    "attrId": "0x0003"
+  }
+}

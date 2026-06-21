@@ -1,0 +1,16 @@
+{
+  "pid": "HeatingMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "manual",
+    "auto",
+    "eco",
+    "holiday"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.heatingMode",
+  "comment": "地暖模式。"
+}

@@ -1,0 +1,24 @@
+{
+  "description": "欧瑞博『防眩智能射灯 S5』色温灯：ZigBee，色温 2700K~6000K，默认开/亮度 70%/色温 6000K，缓亮/缓灭 2s。",
+  "profileId": "ORV.LIGHT.CCT.MF4CB9031811D437A8E7B102F010F1E3E",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.LIGHT.CCT",
+  "modelId": "f4cb9031811d437a8e7b102f010f1e3e",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.light.antiglareS5",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "ColorTemp",
+          "range": {
+            "min": 2700,
+            "max": 6000
+          }
+        }
+      ]
+    }
+  ]
+}

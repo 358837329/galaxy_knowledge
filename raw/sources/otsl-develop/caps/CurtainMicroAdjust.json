@@ -1,0 +1,13 @@
+{
+  "pid": "CurtainMicroAdjust",
+  "type": "command",
+  "dataType": "enum",
+  "values": [
+    "up",
+    "down"
+  ],
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.curtainMicroAdjust",
+  "comment": "窗帘微调：up微调上/down微调下（斑马帘等）。ZigBee 厂商自定义命令。"
+}

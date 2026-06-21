@@ -1,0 +1,10 @@
+{
+  "description": "欧瑞博『精筑系列智能窗帘电机』：ZigBee 开合帘，开/关/停 + 0~100% 行程 + 电机转向 + 查找设备。",
+  "profileId": "ORV.CURTAIN.MOTOR.M312680CF5CCA4130BCB34DBACDA8A413",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.CURTAIN.MOTOR",
+  "modelId": "312680cf5cca4130bcb34dbacda8a413",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.curtain.jingzhu"
+}

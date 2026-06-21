@@ -1,0 +1,18 @@
+{
+  "pid": "AirConMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "cool",
+    "heat",
+    "fan",
+    "dry",
+    "auto",
+    "quickHeat"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.airConMode",
+  "comment": "空调模式：cool制冷/heat制热/fan通风/dry除湿/auto自动/quickHeat快速制热（HVAC 0x0C05）。"
+}

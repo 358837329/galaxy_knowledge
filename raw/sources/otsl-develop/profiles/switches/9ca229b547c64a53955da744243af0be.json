@@ -1,0 +1,21 @@
+{
+  "description": "欧瑞博『MixSwitch 智能开关（一开）』（泰凌微芯片）：ZigBee，EP1 面板（1 按键）+ EP2 继电器 1 路。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.MIX.TL.1K",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.1K",
+  "modelId": "9ca229b547c64a53955da744243af0be",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.mixTl.1key",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

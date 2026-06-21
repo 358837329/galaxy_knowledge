@@ -1,0 +1,98 @@
+{
+  "description": "四键三路智能开关品类模板（新端点模型）：EP1 开关面板本体（4 按键），EP2~EP4 为 3 路继电器（deviceType=Relay，默认子类型 OnOffLight）。默认按键 1~3 单击切换继电器 1~3；按键 4 默认不绑定，留作情景键。",
+  "templateId": "ORV.SW.4K3R",
+  "category": "Switch",
+  "nameI18n": "device.switch.4key3relay",
+  "icon": "switch4",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "KeyPanel",
+      "subDeviceType": "FourKeyPanel",
+      "nameI18n": "device.panel",
+      "caps": [
+        "Keys",
+        "KeyPress"
+      ],
+      "capParams": {
+        "Keys": {
+          "keyCount": 4,
+          "keys": [
+            {
+              "index": 0,
+              "nameI18n": "device.key.n1"
+            },
+            {
+              "index": 1,
+              "nameI18n": "device.key.n2"
+            },
+            {
+              "index": 2,
+              "nameI18n": "device.key.n3"
+            },
+            {
+              "index": 3,
+              "nameI18n": "device.key.n4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ep": 2,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n1",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 3,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n2",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    },
+    {
+      "ep": 4,
+      "deviceType": "Relay",
+      "subDeviceType": "OnOffLight",
+      "nameI18n": "device.relay.n3",
+      "caps": [
+        "Power",
+        "PowerOnState"
+      ]
+    }
+  ],
+  "defaultBinding": [
+    {
+      "trigger": "ep1.KeyPress[keyIndex=0].single",
+      "action": {
+        "type": "local",
+        "target": "ep2.Power",
+        "value": "toggle"
+      }
+    },
+    {
+      "trigger": "ep1.KeyPress[keyIndex=1].single",
+      "action": {
+        "type": "local",
+        "target": "ep3.Power",
+        "value": "toggle"
+      }
+    },
+    {
+      "trigger": "ep1.KeyPress[keyIndex=2].single",
+      "action": {
+        "type": "local",
+        "target": "ep4.Power",
+        "value": "toggle"
+      }
+    }
+  ]
+}

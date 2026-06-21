@@ -1,0 +1,10 @@
+{
+  "pid": "FindDevice",
+  "type": "command",
+  "dataType": "bool",
+  "system": true,
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.findDevice",
+  "comment": "查找设备：下发后设备本地响铃/闪烁，帮助用户定位设备。"
+}

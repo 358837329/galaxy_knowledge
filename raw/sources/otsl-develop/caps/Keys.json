@@ -1,0 +1,20 @@
+{
+  "pid": "Keys",
+  "type": "composite",
+  "dataType": "array",
+  "itemSchema": {
+    "index": "uint8",
+    "nameI18n": "string",
+    "events": [
+      "single",
+      "double",
+      "long",
+      "longRelease"
+    ],
+    "binding": "bindingRule"
+  },
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.keys",
+  "comment": "面板按键定义：描述开关面板按键数量、名称及支持的事件类型。纯配置，不上报事件。"
+}

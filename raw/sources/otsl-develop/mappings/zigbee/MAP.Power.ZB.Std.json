@@ -1,0 +1,25 @@
+{
+  "description": "ZCL OnOff 标准 Power：开/关经 OnOff cluster 0x0006 命令下发（开灯 value=true→cmd 0x01 On、关灯 value=false→cmd 0x00 Off），非属性写，载荷为空；上行读 attr 0x0000。",
+  "mappingId": "MAP.Power.ZB.Std",
+  "pid": "Power",
+  "type": "property",
+  "dataType": "bool",
+  "protocol": "zigbee",
+  "default": true,
+  "cluster": "0x0006",
+  "downlink": {
+    "cmdMap": {
+      "true": "0x01",
+      "false": "0x00"
+    },
+    "payload": []
+  },
+  "uplink": {
+    "attr": "0x0000",
+    "dataType": "bool",
+    "decodeExpr": "raw"
+  },
+  "readProperty": {
+    "attr": "0x0000"
+  }
+}

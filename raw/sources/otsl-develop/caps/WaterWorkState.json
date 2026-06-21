@@ -1,0 +1,16 @@
+{
+  "pid": "WaterWorkState",
+  "type": "property",
+  "access": "r",
+  "dataType": "enum",
+  "values": [
+    "keepWarm",
+    "heating",
+    "ecoHeating",
+    "standby"
+  ],
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.waterWorkState",
+  "comment": "热水器工作状态（只读）：热水器（集成空调 ep4 热水子系统），HVAC 功能码 0x1803，keepWarm=0保温/heating=1常规加热/ecoHeating=2零能耗加热/standby=3待机。"
+}

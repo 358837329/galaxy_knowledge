@@ -1,0 +1,16 @@
+{
+  "pid": "CompressorFreq",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint16",
+  "range": {
+    "min": 20,
+    "max": 120
+  },
+  "step": 1,
+  "unit": "Hz",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.compressorFreq",
+  "comment": "压缩机频率：HVAC 功能码 0x045D，双向，20~120Hz（精度1Hz）。"
+}

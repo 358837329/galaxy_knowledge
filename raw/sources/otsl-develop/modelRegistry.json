@@ -1,0 +1,272 @@
+{
+  "description": "modelId 注册中心：维护设备 modelId 与 OTSL profileId 的映射，入网阶段实例化设备的关键查找表。含 14 款灯、24 款开关、2 款暖通集成机、5 款窗帘电机、1 款底壳继电器（UART）与 2 款银河中控屏 MixPad（WiFi 云原生）。",
+  "schemaVersion": "1.3",
+  "registry": [
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "00000008e5",
+      "profileId": "ORV.LIGHT.CCT.M00000008E5"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "00000008e6",
+      "profileId": "ORV.LIGHT.CCT.M00000008E6"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "872bb12d20af472f865105c5f4dc9223",
+      "profileId": "ORV.LIGHT.CCT.M872BB12D20AF472F865105C5F4DC9223"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "0c33cbcd224345e2aede09ed62e40b24",
+      "profileId": "ORV.LIGHT.CCT.M0C33CBCD224345E2AEDE09ED62E40B24"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "f731c19a484c419282051494ceecd66a",
+      "profileId": "ORV.LIGHT.CCT.MF731C19A484C419282051494CEECD66A"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "13da53959fca4bc881242a39733ea7cc",
+      "profileId": "ORV.LIGHT.CCT.M13DA53959FCA4BC881242A39733EA7CC"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "f4cb9031811d437a8e7b102f010f1e3e",
+      "profileId": "ORV.LIGHT.CCT.MF4CB9031811D437A8E7B102F010F1E3E"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "0043f910a7374db48b27c25ee5ff77b9",
+      "profileId": "ORV.LIGHT.CCT.M0043F910A7374DB48B27C25EE5FF77B9"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "294339fdc9b04613bb6cf1569305b78c",
+      "profileId": "ORV.LIGHT.CCT.M294339FDC9B04613BB6CF1569305B78C"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "71b94d0309094d1e9c678e4c21bbf878",
+      "profileId": "ORV.LIGHT.CCT.M71B94D0309094D1E9C678E4C21BBF878"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "cb7ce9fe2cb147e69c5ea700b39b3d5b",
+      "profileId": "ORV.LIGHT.DIM.MCB7CE9FE2CB147E69C5EA700B39B3D5B"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "1a20628504bf48c88ed698fe96b7867c",
+      "profileId": "ORV.LIGHT.DIM.M1A20628504BF48C88ED698FE96B7867C"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "5c6f32d7da624e2ab1e328d5894e176d",
+      "profileId": "ORV.LIGHT.DIM.M5C6F32D7DA624E2AB1E328D5894E176D"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "a4bd2e25d87b4aca975d6e8101c03dbf",
+      "profileId": "ORV.LIGHT.CCT.MA4BD2E25D87B4ACA975D6E8101C03DBF"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "bb9f06044ad04f43aaeb9e6149e266a5",
+      "profileId": "ORV.SW.C1.1K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "009ca2d0eaf64c868cedfd9039a5a196",
+      "profileId": "ORV.SW.C1.2K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "cd2615bafa7d405585f816365c23bbd2",
+      "profileId": "ORV.SW.C1.3K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "0c66001271c64df288302ba7b6821445",
+      "profileId": "ORV.SW.GAUSS.1K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "ce6a00a00e1b43a8aa86b1ad41a7756a",
+      "profileId": "ORV.SW.GAUSS.2K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "905b6bd1a1084147a4747aac37ed0677",
+      "profileId": "ORV.SW.GAUSS.3K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "b46325fe44e44700bf8ec33fb9321d82",
+      "profileId": "ORV.SW.GAUSS.4K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "b7313321dbe74da384d136a2a3fa2005",
+      "profileId": "ORV.SW.MIX.FB.1K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "f0577b42058845d1941391d3f04f871a",
+      "profileId": "ORV.SW.MIX.FB.2K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "f58591161f344ccea242688a6de7d25d",
+      "profileId": "ORV.SW.MIX.FB.3K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "c2ea8c76f9fe40e5a7de5e8fb8dfb765",
+      "profileId": "ORV.SW.MIX.TL.4K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "9ca229b547c64a53955da744243af0be",
+      "profileId": "ORV.SW.MIX.TL.1K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "00f6229adae24939afe5f73696af8343",
+      "profileId": "ORV.SW.MIX.TL.2K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "3cf4b48740314221971b12c03cce2f3d",
+      "profileId": "ORV.SW.MIX.TL.3K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "68cd193365744ec6a0b2d6aa474f9e42",
+      "profileId": "ORV.SW.TP.1K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "a25b2cdd8c7347d0b450e86815ecaaef",
+      "profileId": "ORV.SW.TP.2K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "9ec2cfbbc04c479e99a6b683946f023c",
+      "profileId": "ORV.SW.TP.3K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "0000000865",
+      "profileId": "ORV.SW.BACH.4K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "0000000866",
+      "profileId": "ORV.SW.BACH.8K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "0000000900",
+      "profileId": "ORV.SW.S1.2K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "00000008fd",
+      "profileId": "ORV.SW.S1.4K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "00000008ff",
+      "profileId": "ORV.SW.S1.8K"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "2810c2403b9c4a5db62cc62d1030d95e",
+      "profileId": "ORV.SW.INWALL.SF.2R"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "bbfed49c738948b989911f9f9f73d759",
+      "profileId": "ORV.SW.HIDDEN.NW.4K3R"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "200000088B",
+      "profileId": "ORV.HVAC.S350L"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "2000000891",
+      "profileId": "ORV.HVAC.V180PRO"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "2400000849",
+      "profileId": "ORV.PANEL.MIXPAD.M2400000849"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "2400000848",
+      "profileId": "ORV.PANEL.MIXPAD.M2400000848"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "43176a649ef44dbf94391e43936f82ac",
+      "profileId": "ORV.CURTAIN.MOTOR.M43176A649EF44DBF94391E43936F82AC"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "0000000076",
+      "profileId": "ORV.CURTAIN.TUBULAR.M0000000076"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "baf22111a0824e07a07514cb009d19f9",
+      "profileId": "ORV.CURTAIN.SHEER.MBAF22111A0824E07A07514CB009D19F9"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "312680cf5cca4130bcb34dbacda8a413",
+      "profileId": "ORV.CURTAIN.MOTOR.M312680CF5CCA4130BCB34DBACDA8A413"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "428f8caf93574815be1a98fa6732c3ea",
+      "profileId": "ORV.CURTAIN.MOTOR.M428F8CAF93574815BE1A98FA6732C3EA"
+    },
+    {
+      "manufacturer": "ORVIBO",
+      "modelId": "4000000009",
+      "profileId": "ORV.SW.RELAY.UART.M4000000009"
+    }
+  ],
+  "fallbackRules": [
+    {
+      "prefix": "CCT-",
+      "profileId": "ORV.LIGHT.CCT.Generic"
+    },
+    {
+      "prefix": "DIM-",
+      "profileId": "ORV.LIGHT.DIM.Generic"
+    },
+    {
+      "prefix": "SW-1K",
+      "profileId": "ORV.SW.1K.Generic"
+    },
+    {
+      "prefix": "PIR-",
+      "profileId": "ORV.SENSOR.PIR.Generic"
+    },
+    {
+      "prefix": "HVAC-",
+      "profileId": "ORV.HVAC.INTEGRATED.Generic"
+    },
+    {
+      "prefix": "CURTAIN-",
+      "profileId": "ORV.CURTAIN.MOTOR.Generic"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "pid": "VoiceAssistant",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.voiceAssistant",
+  "comment": "智能语音：中控屏（MixPad）智能语音助手开关。WiFi 云原生设备，pid+value 直连云，无帧转换。表格《MixPad型号》仅列『智能语音』功能名，未给子属性（唤醒词等），按不透明能力开关建模，不臆造。"
+}

@@ -1,0 +1,16 @@
+{
+  "pid": "ZeroColdWaterDuration",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint16",
+  "range": {
+    "min": 30,
+    "max": 180
+  },
+  "step": 30,
+  "unit": "min",
+  "sceneSupported": false,
+  "scheduleSupported": true,
+  "descI18n": "cap.zeroColdWaterDuration",
+  "comment": "零冷水周期运行时长：HVAC 功能码 0x1805，30~180min 步长30(默认60)；取值 30/60/90/120/150/180。"
+}

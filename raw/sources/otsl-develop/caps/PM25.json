@@ -1,0 +1,11 @@
+{
+  "pid": "PM25",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint16",
+  "unit": "μg/m³",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.pm25",
+  "comment": "PM2.5。"
+}

@@ -1,0 +1,16 @@
+{
+  "pid": "FreshAirMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "auto",
+    "manual",
+    "sleep",
+    "strong"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.freshAirMode",
+  "comment": "新风模式。"
+}

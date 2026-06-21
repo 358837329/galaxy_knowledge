@@ -1,0 +1,25 @@
+{
+  "description": "全彩灯（RGBW）品类模板：彩色 + 冷暖白 + 场景模式 + 断电记忆 + 渐变时长。",
+  "templateId": "ORV.LIGHT.RGBW",
+  "category": "Light",
+  "nameI18n": "device.light.rgbw",
+  "icon": "lightRgbw",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Light",
+      "subDeviceType": "RgbwLight",
+      "caps": [
+        "Power",
+        "Brightness",
+        "ColorTemp",
+        "ColorRGB",
+        "ColorMode",
+        "LightScene",
+        "PowerOnState",
+        "TransitionOnTime",
+        "TransitionOffTime"
+      ]
+    }
+  ]
+}

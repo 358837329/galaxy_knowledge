@@ -1,0 +1,9 @@
+{
+  "pid": "TamperAlarm",
+  "type": "event",
+  "dataType": "bool",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.tamperAlarm",
+  "comment": "防拆告警。"
+}

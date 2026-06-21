@@ -1,0 +1,9 @@
+{
+  "description": "KeyPress 上报",
+  "mappingId": "MAP.KeyPress.ZB.Std",
+  "pid": "KeyPress",
+  "type": "event",
+  "dataType": "struct",
+  "protocol": "zigbee",
+  "default": true
+}

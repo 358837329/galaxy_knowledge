@@ -1,0 +1,17 @@
+{
+  "pid": "ZeroColdWaterJogDuration",
+  "type": "property",
+  "access": "rw",
+  "dataType": "uint8",
+  "range": {
+    "min": 1,
+    "max": 5
+  },
+  "step": 1,
+  "default": 3,
+  "unit": "min",
+  "sceneSupported": false,
+  "scheduleSupported": true,
+  "descI18n": "cap.zeroColdWaterJogDuration",
+  "comment": "零冷水单次运行时长：HVAC 功能码 0x180D，1~5min(默认3)。"
+}

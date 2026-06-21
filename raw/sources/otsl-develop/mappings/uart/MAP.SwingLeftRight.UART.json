@@ -1,0 +1,35 @@
+{
+  "description": "设定左右扫风：功能码 0x0C09，off=0/swing=1/pos1~5=2~6。",
+  "mappingId": "MAP.SwingLeftRight.UART",
+  "pid": "SwingLeftRight",
+  "type": "property",
+  "dataType": "enum",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0C09",
+  "length": 2,
+  "access": "rw",
+  "valueMap": {
+    "off": 0,
+    "swing": 1,
+    "pos1": 2,
+    "pos2": 3,
+    "pos3": 4,
+    "pos4": 5,
+    "pos5": 6
+  },
+  "downlink": {
+    "cmdType": "0x17",
+    "cmdId": "0x0002",
+    "encodeExpr": "valueMap[value]"
+  },
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "valueMapInverse[raw]"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

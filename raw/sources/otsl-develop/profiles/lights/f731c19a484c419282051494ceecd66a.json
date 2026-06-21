@@ -1,0 +1,25 @@
+{
+  "description": "欧瑞博『智能灯带控制器二代』色温灯：ZigBee，色温 2700K~6500K，默认开/亮度 70%/色温 6500K，缓亮/缓灭 2s。",
+  "profileId": "ORV.LIGHT.CCT.MF731C19A484C419282051494CEECD66A",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.LIGHT.CCT",
+  "modelId": "f731c19a484c419282051494ceecd66a",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.light.stripCtrlV2",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "ColorTemp",
+          "range": {
+            "min": 2700,
+            "max": 6500
+          },
+          "default": 6500
+        }
+      ]
+    }
+  ]
+}

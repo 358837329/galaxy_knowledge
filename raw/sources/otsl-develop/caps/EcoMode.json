@@ -1,0 +1,10 @@
+{
+  "pid": "EcoMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "bool",
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.ecoMode",
+  "comment": "节能模式。"
+}

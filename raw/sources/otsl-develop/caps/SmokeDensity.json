@@ -1,0 +1,11 @@
+{
+  "pid": "SmokeDensity",
+  "type": "property",
+  "access": "r",
+  "dataType": "uint16",
+  "unit": "ppm",
+  "sceneSupported": false,
+  "scheduleSupported": false,
+  "descI18n": "cap.smokeDensity",
+  "comment": "烟雾浓度。"
+}

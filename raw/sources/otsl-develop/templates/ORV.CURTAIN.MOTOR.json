@@ -1,0 +1,19 @@
+{
+  "description": "开合帘电机品类模板（ZigBee Window Covering）：开/关/停 + 百分比行程 + 电机转向；FindDevice 构建期注入。",
+  "templateId": "ORV.CURTAIN.MOTOR",
+  "category": "Curtain",
+  "nameI18n": "device.curtain.motor",
+  "icon": "curtainMotor",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "Curtain",
+      "subDeviceType": "CurtainMotor",
+      "caps": [
+        "CurtainAction",
+        "CurtainPosition",
+        "CurtainReverse"
+      ]
+    }
+  ]
+}

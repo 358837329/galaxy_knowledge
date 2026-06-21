@@ -1,0 +1,33 @@
+{
+  "description": "空调工作模式：功能码 0x0C05，按 valueMap 编码（cool=0/heat=1/fan=2/dry=3/quickHeat=4）。",
+  "mappingId": "MAP.AirConMode.UART",
+  "pid": "AirConMode",
+  "type": "property",
+  "dataType": "enum",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0C05",
+  "length": 2,
+  "access": "rw",
+  "valueMap": {
+    "cool": 0,
+    "heat": 1,
+    "fan": 2,
+    "dry": 3,
+    "quickHeat": 4
+  },
+  "downlink": {
+    "cmdType": "0x17",
+    "cmdId": "0x0002",
+    "encodeExpr": "valueMap[value]"
+  },
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "valueMapInverse[raw]"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

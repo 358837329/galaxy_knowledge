@@ -1,0 +1,14 @@
+{
+  "description": "窗帘限位设置：ZigBee 厂商自定义命令（设上/下限、清除）；标准 Window Covering 无对应命令，cmd 待厂商规范确认。",
+  "mappingId": "MAP.CurtainLimitSet.ZB.Mfg",
+  "pid": "CurtainLimitSet",
+  "type": "command",
+  "dataType": "enum",
+  "protocol": "zigbee",
+  "default": true,
+  "mfgSpecific": true,
+  "cluster": "0x0102",
+  "downlink": {
+    "note": "厂商自定义限位命令"
+  }
+}

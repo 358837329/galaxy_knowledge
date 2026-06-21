@@ -1,0 +1,39 @@
+{
+  "description": "欧瑞博『隐藏式零火线开关（国标版）』：ZigBee，EP1 面板（4 按键）+ EP2~EP4 继电器 3 路；按键 4~4 为情景键，默认不绑定继电器。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.HIDDEN.NW.4K3R",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.4K3R",
+  "modelId": "bbfed49c738948b989911f9f9f73d759",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.hiddenNw",
+  "overrides": [
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

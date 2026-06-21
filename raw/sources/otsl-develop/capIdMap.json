@@ -1,0 +1,350 @@
+{
+  "description": "pid ↔ capId 双向映射表。云端/APP 只用 pid，网关/UART 按需使用 capId。已发布条目永不变更。",
+  "schemaVersion": "1.4",
+  "map": [
+    {
+      "pid": "FindDevice",
+      "capId": 1
+    },
+    {
+      "pid": "Online",
+      "capId": 2
+    },
+    {
+      "pid": "Power",
+      "capId": 16
+    },
+    {
+      "pid": "Brightness",
+      "capId": 17
+    },
+    {
+      "pid": "ColorTemp",
+      "capId": 18
+    },
+    {
+      "pid": "ColorRGB",
+      "capId": 19
+    },
+    {
+      "pid": "ColorMode",
+      "capId": 20
+    },
+    {
+      "pid": "LightScene",
+      "capId": 21
+    },
+    {
+      "pid": "PowerToggle",
+      "capId": 25
+    },
+    {
+      "pid": "PowerOnState",
+      "capId": 22
+    },
+    {
+      "pid": "TransitionOnTime",
+      "capId": 23
+    },
+    {
+      "pid": "TransitionOffTime",
+      "capId": 24
+    },
+    {
+      "pid": "Relay",
+      "capId": 32
+    },
+    {
+      "pid": "LedIndicator",
+      "capId": 33
+    },
+    {
+      "pid": "Keys",
+      "capId": 34
+    },
+    {
+      "pid": "KeyPress",
+      "capId": 35
+    },
+    {
+      "pid": "KeyBinding",
+      "capId": 36
+    },
+    {
+      "pid": "FanSpeed",
+      "capId": 48
+    },
+    {
+      "pid": "FanMode",
+      "capId": 49
+    },
+    {
+      "pid": "FanOscillate",
+      "capId": 50
+    },
+    {
+      "pid": "FanTimer",
+      "capId": 51
+    },
+    {
+      "pid": "CurtainPosition",
+      "capId": 64
+    },
+    {
+      "pid": "CurtainAction",
+      "capId": 65
+    },
+    {
+      "pid": "CurtainAngle",
+      "capId": 66
+    },
+    {
+      "pid": "CurtainReverse",
+      "capId": 67
+    },
+    {
+      "pid": "CurtainType",
+      "capId": 68
+    },
+    {
+      "pid": "CurtainPanelWidth",
+      "capId": 69
+    },
+    {
+      "pid": "AirConMode",
+      "capId": 256
+    },
+    {
+      "pid": "TargetTemp",
+      "capId": 257
+    },
+    {
+      "pid": "CurrentTemp",
+      "capId": 258
+    },
+    {
+      "pid": "AirConFanSpeed",
+      "capId": 259
+    },
+    {
+      "pid": "SwingMode",
+      "capId": 260
+    },
+    {
+      "pid": "EcoMode",
+      "capId": 261
+    },
+    {
+      "pid": "HeatingMode",
+      "capId": 272
+    },
+    {
+      "pid": "HeatingWaterTemp",
+      "capId": 273
+    },
+    {
+      "pid": "ChildLock",
+      "capId": 274
+    },
+    {
+      "pid": "WaterTemp",
+      "capId": 288
+    },
+    {
+      "pid": "WaterMode",
+      "capId": 289
+    },
+    {
+      "pid": "WaterRemain",
+      "capId": 290
+    },
+    {
+      "pid": "FreshAirMode",
+      "capId": 304
+    },
+    {
+      "pid": "FreshAirSpeed",
+      "capId": 305
+    },
+    {
+      "pid": "FilterLife",
+      "capId": 306
+    },
+    {
+      "pid": "PM25",
+      "capId": 307
+    },
+    {
+      "pid": "CO2",
+      "capId": 308
+    },
+    {
+      "pid": "HeatExchange",
+      "capId": 309
+    },
+    {
+      "pid": "Motion",
+      "capId": 320
+    },
+    {
+      "pid": "Presence",
+      "capId": 321
+    },
+    {
+      "pid": "Illuminance",
+      "capId": 322
+    },
+    {
+      "pid": "PresenceDistance",
+      "capId": 323
+    },
+    {
+      "pid": "PresenceSensitivity",
+      "capId": 324
+    },
+    {
+      "pid": "ContactState",
+      "capId": 336
+    },
+    {
+      "pid": "TamperAlarm",
+      "capId": 337
+    },
+    {
+      "pid": "Humidity",
+      "capId": 352
+    },
+    {
+      "pid": "Temperature",
+      "capId": 353
+    },
+    {
+      "pid": "SosAlarm",
+      "capId": 368
+    },
+    {
+      "pid": "SmokeAlarm",
+      "capId": 384
+    },
+    {
+      "pid": "SmokeDensity",
+      "capId": 385
+    },
+    {
+      "pid": "SelfTest",
+      "capId": 386
+    },
+    {
+      "pid": "BatteryLevel",
+      "capId": 480
+    },
+    {
+      "pid": "LowBattery",
+      "capId": 481
+    },
+    {
+      "pid": "FaultAlarm",
+      "capId": 482
+    },
+    {
+      "pid": "FaultCode",
+      "capId": 483
+    },
+    {
+      "pid": "Anion",
+      "capId": 262
+    },
+    {
+      "pid": "AcFanMode",
+      "capId": 264
+    },
+    {
+      "pid": "AcFanLevel",
+      "capId": 265
+    },
+    {
+      "pid": "SwingUpDown",
+      "capId": 266
+    },
+    {
+      "pid": "SwingLeftRight",
+      "capId": 267
+    },
+    {
+      "pid": "FanCoilCleanTime",
+      "capId": 268
+    },
+    {
+      "pid": "ZeroColdWater",
+      "capId": 293
+    },
+    {
+      "pid": "ZeroColdWaterJog",
+      "capId": 294
+    },
+    {
+      "pid": "ZeroColdWaterDuration",
+      "capId": 295
+    },
+    {
+      "pid": "WaterSterilize",
+      "capId": 484
+    },
+    {
+      "pid": "WaterWorkState",
+      "capId": 291
+    },
+    {
+      "pid": "WaterHeatTimeLeft",
+      "capId": 292
+    },
+    {
+      "pid": "ZeroColdWaterJogDuration",
+      "capId": 296
+    },
+    {
+      "pid": "WaterForceHeat",
+      "capId": 297
+    },
+    {
+      "pid": "FilterReset",
+      "capId": 311
+    },
+    {
+      "pid": "FreshAirVolume",
+      "capId": 312
+    },
+    {
+      "pid": "EnergyStat",
+      "capId": 417
+    },
+    {
+      "pid": "OutdoorTemp",
+      "capId": 418
+    },
+    {
+      "pid": "HostRunMode",
+      "capId": 419
+    },
+    {
+      "pid": "CompressorFreq",
+      "capId": 420
+    },
+    {
+      "pid": "CurtainLimitSet",
+      "capId": 70
+    },
+    {
+      "pid": "CurtainMicroAdjust",
+      "capId": 71
+    },
+    {
+      "pid": "Music",
+      "capId": 485
+    },
+    {
+      "pid": "VoiceAssistant",
+      "capId": 486
+    }
+  ]
+}

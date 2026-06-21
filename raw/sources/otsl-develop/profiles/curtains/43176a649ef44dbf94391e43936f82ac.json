@@ -1,0 +1,10 @@
+{
+  "description": "欧瑞博『银河系列智能窗帘电机（动力款）』：ZigBee 开合帘，开/关/停 + 0~100% 行程 + 电机转向 + 查找设备。",
+  "profileId": "ORV.CURTAIN.MOTOR.M43176A649EF44DBF94391E43936F82AC",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.CURTAIN.MOTOR",
+  "modelId": "43176a649ef44dbf94391e43936f82ac",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.curtain.galaxyMotor"
+}

@@ -1,0 +1,20 @@
+{
+  "description": "银河中控屏 MixPad 品类模板：WiFi 直连云的中控屏，云原生 pid+value（无 ZigBee/UART 帧转换）。《MixPad型号》控制类功能=无；设置类能力 音乐 Music / 智能语音 VoiceAssistant，按型号在 Profile 裁剪（S7 全含，S4 仅语音）。能力经默认 WiFi 映射解析，模板不需 capMappings。",
+  "templateId": "ORV.PANEL.MIXPAD",
+  "category": "Panel",
+  "nameI18n": "device.panel.mixpad",
+  "icon": "mixpad",
+  "protocol": "wifi",
+  "endpoints": [
+    {
+      "ep": 1,
+      "deviceType": "ControlPanel",
+      "subDeviceType": "MixPad",
+      "nameI18n": "device.panel.mixpad",
+      "caps": [
+        "Music",
+        "VoiceAssistant"
+      ]
+    }
+  ]
+}

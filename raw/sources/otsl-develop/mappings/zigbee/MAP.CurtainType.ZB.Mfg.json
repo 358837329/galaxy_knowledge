@@ -1,0 +1,14 @@
+{
+  "description": "窗帘帘类设置：ZigBee 厂商自定义（Orvibo）属性/命令，cluster 0x0102 厂商扩展；具体 manufacturerCode/cmd 待厂商规范确认。",
+  "mappingId": "MAP.CurtainType.ZB.Mfg",
+  "pid": "CurtainType",
+  "type": "property",
+  "dataType": "enum",
+  "protocol": "zigbee",
+  "default": true,
+  "mfgSpecific": true,
+  "cluster": "0x0102",
+  "downlink": {
+    "note": "厂商自定义，设置卷帘/百叶帘/斑马帘/香格里拉帘"
+  }
+}

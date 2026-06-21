@@ -1,0 +1,21 @@
+{
+  "description": "室内温度上传（只读）：功能码 0x0C03，上行 raw/100。",
+  "mappingId": "MAP.CurrentTemp.UART",
+  "pid": "CurrentTemp",
+  "type": "property",
+  "dataType": "float",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0C03",
+  "length": 2,
+  "access": "r",
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw / 100"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

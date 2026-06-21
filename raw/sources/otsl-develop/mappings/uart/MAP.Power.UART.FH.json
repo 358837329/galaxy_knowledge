@@ -1,0 +1,26 @@
+{
+  "description": "地暖开关控制：功能码 0x0C11，下行 value?1:0，上行 raw!=0。",
+  "mappingId": "MAP.Power.UART.FH",
+  "pid": "Power",
+  "type": "property",
+  "dataType": "bool",
+  "protocol": "uart",
+  "default": false,
+  "serviceId": "0x000000F6",
+  "attrId": "0x0C11",
+  "length": 2,
+  "access": "rw",
+  "downlink": {
+    "cmdType": "0x17",
+    "cmdId": "0x0002",
+    "encodeExpr": "value ? 1 : 0"
+  },
+  "uplink": {
+    "cmdType": "0x18",
+    "decodeExpr": "raw != 0"
+  },
+  "readProperty": {
+    "cmdType": "0x17",
+    "cmdId": "0x0004"
+  }
+}

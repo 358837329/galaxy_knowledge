@@ -1,0 +1,30 @@
+{
+  "description": "欧瑞博『智能开关（入墙式）单火版』：ZigBee，无面板按键，EP1~EP2 为 2 路继电器（deviceType=Relay，默认子类型 OnOffLight）。继电器默认关 / 断电记忆 keep。",
+  "profileId": "ORV.SW.INWALL.SF.2R",
+  "profileVersion": "1.0.0",
+  "basedOn": "ORV.SW.2R",
+  "modelId": "2810c2403b9c4a5db62cc62d1030d95e",
+  "manufacturer": "ORVIBO",
+  "protocol": "zigbee",
+  "nameI18n": "device.switch.inwallSf",
+  "overrides": [
+    {
+      "ep": 1,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "caps": [
+        {
+          "pid": "Power",
+          "default": false
+        }
+      ]
+    }
+  ]
+}

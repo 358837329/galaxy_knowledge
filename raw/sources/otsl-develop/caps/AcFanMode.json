@@ -1,0 +1,16 @@
+{
+  "pid": "AcFanMode",
+  "type": "property",
+  "access": "rw",
+  "dataType": "enum",
+  "values": [
+    "auto",
+    "quiet",
+    "strong",
+    "stepless"
+  ],
+  "sceneSupported": true,
+  "scheduleSupported": true,
+  "descI18n": "cap.acFanMode",
+  "comment": "空调风速方式（功能码0x0C02）：auto自动(0)/quiet静音(1)/strong强劲(2)/stepless无级(101~200，按AcFanLevel)。线序见《内机-面板通信协议》。与AcFanLevel共编码到0x0C02。"
+}

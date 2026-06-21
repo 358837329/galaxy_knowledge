@@ -1,0 +1,11 @@
+{
+  "description": "音乐能力 WiFi 云原生映射：MixPad 为 WiFi 直连云设备，固件直接以 pid+value 交互，无 ZigBee/UART 帧转换（无 attrId/cmdType/encodeExpr）。云端透传 Music 布尔值。",
+  "mappingId": "MAP.Music.WiFi",
+  "pid": "Music",
+  "type": "property",
+  "dataType": "bool",
+  "protocol": "wifi",
+  "default": true,
+  "cloudNative": true,
+  "access": "rw"
+}
